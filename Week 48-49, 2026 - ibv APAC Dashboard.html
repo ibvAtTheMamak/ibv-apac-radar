@@ -1,0 +1,1511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zbdsytxf0c");
+    try { clarity("set","dashboard_edition",document.title); } catch(e) {}
+</script>
+<title>Market Radar: Week 48-49, 2026 (25 Nov – 7 Dec 2026)</title>
+<style>
+  :root{
+    --ink:#0a2540;
+    --paper:#f2f5f7;
+    --panel:#ffffff;
+    --line:#d7e0e7;
+    --moss:#0f5c96;
+    --moss-dark:#0b3d66;
+    --amber:#e2962f;
+    --amber-dark:#a86a1a;
+    --muted:#5c6670;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family: 'Iowan Old Style','Palatino Linotype',Georgia,serif;
+    line-height:1.5;
+  }
+  .wrap{max-width:1080px;margin:0 auto;padding:48px 28px 80px;}
+
+  header.top{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-end;
+    border-bottom:2px solid var(--ink);
+    padding-bottom:22px;
+    margin-bottom:8px;
+    flex-wrap:wrap;
+    gap:16px;
+  }
+  header.top h1{
+    font-size:2.15rem;
+    margin:0;
+    font-weight:600;
+    letter-spacing:-0.01em;
+  }
+  header.top .sub{
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    font-size:0.86rem;
+    color:var(--muted);
+    max-width:360px;
+    text-align:right;
+  }
+  header.top .range{
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    font-size:0.78rem;
+    color:var(--moss-dark);
+    font-weight:600;
+    text-transform:uppercase;
+    letter-spacing:0.06em;
+  }
+
+  .jumpnav{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+    margin:14px 0 0;
+  }
+  .jumpnav a{
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    font-size:0.76rem;
+    font-weight:600;
+    color:var(--moss-dark);
+    text-decoration:none;
+    border:1px solid var(--moss);
+    padding:5px 13px;
+    border-radius:20px;
+    background:var(--panel);
+    transition:background 0.15s ease, color 0.15s ease;
+    white-space:nowrap;
+  }
+  .jumpnav a:hover{
+    background:var(--moss);
+    color:#fff;
+  }
+  .jumpnav a.quiet{
+    color:var(--muted);
+    border-color:var(--line);
+  }
+  .jumpnav a.quiet:hover{
+    background:var(--muted);
+    border-color:var(--muted);
+    color:#fff;
+  }
+  html{scroll-behavior:smooth;}
+  .country-section{scroll-margin-top:24px;}
+
+  .stats{
+    display:grid;
+    grid-template-columns: repeat(4,1fr);
+    gap:1px;
+    background:var(--line);
+    margin:28px 0 40px;
+    border:1px solid var(--line);
+  }
+  .stat{
+    background:var(--panel);
+    padding:18px 20px;
+  }
+  .stat .n{
+    font-size:2rem;
+    font-weight:600;
+    color:var(--moss-dark);
+    font-variant-numeric: tabular-nums;
+  }
+  .stat .l{
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    font-size:0.74rem;
+    color:var(--muted);
+    text-transform:uppercase;
+    letter-spacing:0.05em;
+    margin-top:4px;
+  }
+
+  /* ===== KEY TOPICS ===== */
+  .topics-head{
+    margin:0 0 4px;
+  }
+  .topics-head h2{
+    font-size:1.6rem;
+    margin:0 0 2px;
+    font-weight:600;
+  }
+  .topics-head p{
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    font-size:0.84rem;
+    color:var(--muted);
+    margin:0 0 26px;
+  }
+
+  .topic{
+    border-top:2px solid var(--ink);
+    padding:24px 0 30px;
+  }
+  .topic-num{
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    font-size:0.7rem;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    color:var(--amber-dark);
+    font-weight:700;
+    margin-bottom:6px;
+  }
+  .topic h3{
+    font-size:1.25rem;
+    margin:0 0 10px;
+    font-weight:600;
+    line-height:1.3;
+  }
+  .topic p.lead{
+    font-size:0.98rem;
+    margin:0 0 16px;
+    max-width:720px;
+  }
+  .topic p.note{
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    font-size:0.78rem;
+    color:var(--muted);
+    margin:12px 0 0;
+    max-width:720px;
+  }
+
+  /* grouped bar chart (Chart A) */
+  .chart-a{
+    display:flex;
+    gap:36px;
+    align-items:flex-end;
+    height:190px;
+    padding:0 8px 0 0;
+    margin:22px 0 6px;
+    border-bottom:1px solid var(--ink);
+  }
+  .chart-a .group{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:8px;
+  }
+  .chart-a .bars-row{
+    display:flex;
+    gap:6px;
+    align-items:flex-end;
+    height:150px;
+  }
+  .chart-a .col{
+    width:34px;
+    display:flex;
+    flex-direction:column;
+    justify-content:flex-end;
+    align-items:center;
+  }
+  .chart-a .val{
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    font-size:0.7rem;
+    color:var(--ink);
+    margin-bottom:4px;
+    font-variant-numeric: tabular-nums;
+  }
+  .chart-a .bar{
+    width:100%;
+    border-radius:1px 1px 0 0;
+  }
+  .chart-a .bar.solar{ background:var(--moss); }
+  .chart-a .bar.wind{ background:var(--amber); }
+  .chart-a .glabel{
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    font-size:0.76rem;
+    font-weight:600;
+    color:var(--ink);
+  }
+  .legend{
+    display:flex;
+    gap:18px;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    font-size:0.76rem;
+    color:var(--muted);
+    margin-bottom:4px;
+  }
+  .legend span{display:inline-flex;align-items:center;gap:6px;}
+  .legend i{width:10px;height:10px;display:inline-block;border-radius:1px;}
+  .legend i.solar{background:var(--moss);}
+  .legend i.wind{background:var(--amber);}
+
+  /* horizontal bar chart (Chart B) */
+  .chart-b{margin:20px 0 6px;}
+  .hbar-row{
+    display:grid;
+    grid-template-columns:120px 1fr 108px;
+    align-items:center;
+    gap:12px;
+    padding:8px 0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  }
+  .hbar-row .name{font-size:0.88rem;}
+  .hbar-track{background:var(--line);height:16px;}
+  .hbar-fill{height:100%;background:linear-gradient(90deg,var(--moss),var(--moss-dark));}
+  .hbar-row .figure{font-size:0.78rem;color:var(--muted);text-align:right;}
+
+  /* small data table used in topic 2 */
+  .rate-table{
+    width:100%;
+    max-width:560px;
+    border-collapse:collapse;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    font-size:0.82rem;
+    margin:18px 0 6px;
+  }
+  .rate-table th, .rate-table td{
+    text-align:left;
+    padding:7px 12px 7px 0;
+    border-bottom:1px solid var(--line);
+  }
+  .rate-table th{
+    color:var(--muted);
+    font-weight:600;
+    text-transform:uppercase;
+    font-size:0.66rem;
+    letter-spacing:0.05em;
+  }
+  .rate-table td.num{font-variant-numeric:tabular-nums;}
+
+  /* ===== COUNTRY SECTIONS ===== */
+  .country-section{
+    margin-bottom:8px;
+    border-top:2px solid var(--ink);
+  }
+  .country-head{
+    display:flex;
+    align-items:baseline;
+    gap:10px;
+    padding:22px 0 4px;
+  }
+  .country-head h2{
+    font-size:1.35rem;
+    margin:0;
+    font-weight:600;
+  }
+  .country-head .count-pill{
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    font-size:0.7rem;
+    letter-spacing:0.04em;
+    color:var(--moss-dark);
+    border:1px solid var(--moss);
+    padding:2px 8px;
+    border-radius:20px;
+  }
+
+  .subsection{
+    padding:14px 0 4px;
+  }
+  .subsection h4{
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    font-size:0.72rem;
+    text-transform:uppercase;
+    letter-spacing:0.07em;
+    color:var(--amber-dark);
+    font-weight:700;
+    margin:0 0 6px;
+    border-bottom:1px solid var(--line);
+    padding-bottom:8px;
+  }
+
+  .entry{
+    padding:14px 0;
+    border-top:1px solid var(--line);
+    display:grid;
+    grid-template-columns: 84px 1fr;
+    gap:16px;
+  }
+  .subsection .entry:first-of-type{border-top:none;}
+  .entry .date{
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    font-size:0.76rem;
+    color:var(--muted);
+    padding-top:3px;
+  }
+  .entry h3{
+    margin:0 0 5px;
+    font-size:0.99rem;
+    font-weight:600;
+    line-height:1.35;
+  }
+  .entry p{
+    margin:0 0 7px;
+    font-size:0.9rem;
+    color:#233b4d;
+  }
+  .entry a{
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    font-size:0.76rem;
+    color:var(--moss-dark);
+    text-decoration:none;
+    border-bottom:1px solid var(--moss);
+  }
+  .entry a:hover{color:var(--amber); border-color:var(--amber);}
+
+  .similar{
+    margin-top:10px;
+  }
+  .similar summary{
+    display:inline-block;
+    cursor:pointer;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    font-size:0.72rem;
+    font-weight:600;
+    color:var(--amber-dark);
+    border:1px solid var(--amber);
+    border-radius:20px;
+    padding:4px 12px;
+    list-style:none;
+    user-select:none;
+  }
+  .similar summary::-webkit-details-marker{display:none;}
+  .similar summary::before{
+    content:"⌕ ";
+  }
+  .similar summary:hover{
+    background:var(--amber);
+    color:#fff;
+  }
+  .similar[open] summary{
+    background:var(--amber);
+    color:#fff;
+  }
+  .similar .kind{
+    font-size:0.62rem;
+    text-transform:uppercase;
+    letter-spacing:0.05em;
+    opacity:0.8;
+    margin-left:4px;
+  }
+  .similar ul{
+    list-style:none;
+    margin:10px 0 2px;
+    padding:0 0 0 14px;
+    border-left:2px solid var(--line);
+  }
+  .similar li{
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    font-size:0.82rem;
+    padding:6px 0;
+    color:#233b4d;
+  }
+  .similar li .sdate{
+    color:var(--muted);
+    font-size:0.72rem;
+    margin-right:8px;
+    font-variant-numeric:tabular-nums;
+  }
+  .similar li a{
+    color:var(--ink);
+    text-decoration:none;
+    border-bottom:1px solid var(--line);
+  }
+  .similar li a:hover{color:var(--amber-dark); border-color:var(--amber);}
+  .similar .empty-similar{
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    font-size:0.8rem;
+    color:#8a97a3;
+    margin:10px 0 2px;
+    padding-left:14px;
+    border-left:2px solid var(--line);
+  }
+
+  .empty-sub{
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    font-size:0.8rem;
+    color:#8a97a3;
+    padding:10px 0 10px;
+  }
+
+  .pastentries{
+    margin:0 0 16px;
+  }
+  .pastentries summary{
+    display:inline-block;
+    cursor:pointer;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    font-size:0.72rem;
+    font-weight:600;
+    color:var(--moss-dark);
+    border:1px solid var(--moss);
+    border-radius:20px;
+    padding:4px 12px;
+    list-style:none;
+    user-select:none;
+  }
+  .pastentries summary::-webkit-details-marker{display:none;}
+  .pastentries summary::before{
+    content:"↺ ";
+  }
+  .pastentries summary:hover{
+    background:var(--moss);
+    color:#fff;
+  }
+  .pastentries[open] summary{
+    background:var(--moss);
+    color:#fff;
+  }
+  .pastentries .kind{
+    font-size:0.62rem;
+    text-transform:uppercase;
+    letter-spacing:0.05em;
+    opacity:0.8;
+    margin-left:4px;
+  }
+  .pastentries ul{
+    list-style:none;
+    margin:10px 0 2px;
+    padding:0 0 0 14px;
+    border-left:2px solid var(--line);
+  }
+  .pastentries li{
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    font-size:0.82rem;
+    padding:6px 0;
+    color:#233b4d;
+  }
+  .pastentries li .sdate{
+    color:var(--muted);
+    font-size:0.72rem;
+    margin-right:8px;
+    font-variant-numeric:tabular-nums;
+  }
+  .pastentries li a{
+    color:var(--ink);
+    text-decoration:none;
+    border-bottom:1px solid var(--line);
+  }
+  .pastentries li a:hover{color:var(--moss-dark); border-color:var(--moss);}
+
+  .empty-note{
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    font-size:0.82rem;
+    color:var(--muted);
+    padding:14px 0 24px;
+    border-top:2px solid var(--ink);
+  }
+
+  footer{
+    margin-top:44px;
+    padding-top:16px;
+    border-top:2px solid var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    font-size:0.74rem;
+    color:var(--muted);
+  }
+
+  @media (max-width:600px){
+    .stats{grid-template-columns:repeat(2,1fr);}
+    .entry{grid-template-columns:1fr;gap:4px;}
+    .entry .date{padding-top:0;}
+    header.top .sub{text-align:left;max-width:none;}
+    .chart-a{gap:16px;}
+    .hbar-row{grid-template-columns:88px 1fr 78px;}
+  }
+  /* S&P library section at bottom */
+  .sp-library{
+    margin:48px 0 0;
+    padding:24px 28px;
+    background:color-mix(in srgb,#E5312B 4%,var(--bg));
+    border:1px solid color-mix(in srgb,#E5312B 18%,transparent);
+    border-radius:8px;
+  }
+  .sp-library h2{
+    font-size:0.95rem;
+    font-weight:700;
+    color:#E5312B;
+    margin:0 0 3px;
+    letter-spacing:0.01em;
+  }
+  .sp-library .sp-lib-note{
+    font-size:0.77rem;
+    color:var(--muted);
+    margin:0 0 18px;
+  }
+  .sp-lib-row{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:16px;
+    padding:9px 0;
+    border-bottom:1px solid color-mix(in srgb,#E5312B 12%,transparent);
+  }
+  .sp-lib-row:last-child{border-bottom:none;}
+  .sp-lib-title{
+    font-size:0.87rem;
+    color:var(--body);
+    flex:1;
+  }
+  .sp-lib-links{
+    display:flex;
+    gap:7px;
+    flex-shrink:0;
+  }
+  .sp-lib-links a{
+    display:inline-block;
+    font-size:0.68rem;
+    font-weight:800;
+    letter-spacing:0.06em;
+    text-transform:uppercase;
+    color:#E5312B;
+    border:1.5px solid #E5312B;
+    border-radius:4px;
+    padding:3px 10px;
+    text-decoration:none;
+    transition:background 0.15s,color 0.15s;
+  }
+  .sp-lib-links a:hover{background:#E5312B;color:#fff;}
+  /* S&P tag on date column */
+  .sp-tag{
+    display:block;
+    font-size:0.58rem;
+    font-weight:800;
+    letter-spacing:0.07em;
+    text-transform:uppercase;
+    color:#E5312B;
+    margin-top:5px;
+  }
+
+  /* ===== SUMMARY (above Key Topics) ===== */
+  .summary{
+    margin:0 0 30px;
+    padding:18px 22px 16px;
+    border-left:4px solid var(--moss);
+    background:color-mix(in srgb,var(--moss) 5%,transparent);
+    border-radius:0 6px 6px 0;
+  }
+  .summary h2{
+    font-size:1.05rem;
+    margin:0 0 10px;
+    font-weight:600;
+  }
+  .summary ul{margin:0; padding-left:18px;}
+  .summary li{
+    font-size:0.96rem;
+    line-height:1.5;
+    margin:0 0 10px;
+    max-width:780px;
+  }
+  .summary li:last-child{margin-bottom:0;}
+  .summary li strong{
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    font-size:0.7rem;
+    letter-spacing:0.07em;
+    text-transform:uppercase;
+    color:var(--amber-dark);
+    margin-right:6px;
+  }
+  .rate-table.wide{max-width:780px;}
+  .rate-table.wide td.num{text-align:right;}
+
+  /* ===== EMPTY SUBSECTIONS STRIP (bottom of each country section) ===== */
+  .empty-strip{
+    margin-top:22px;
+    padding-top:12px;
+    border-top:1px solid var(--line);
+  }
+  .empty-strip .strip-label{
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    font-size:0.72rem;
+    color:var(--muted);
+    margin:0 0 10px;
+  }
+  .empty-grid{
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:14px;
+    align-items:start;
+  }
+  .empty-card{
+    background:color-mix(in srgb,var(--muted) 7%,transparent);
+    border-radius:6px;
+    padding:10px 12px 8px;
+  }
+  .empty-card h4{
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    font-size:0.72rem;
+    text-transform:uppercase;
+    letter-spacing:0.07em;
+    color:var(--amber-dark);
+    font-weight:700;
+    margin:0 0 4px;
+  }
+  .empty-card .pastentries{margin-top:2px;}
+  .empty-card .nopast{font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;font-size:0.78rem;color:#8a97a3;}
+  @media (max-width:760px){.empty-grid{grid-template-columns:1fr;}}
+
+  .rate-table tr.grp td{
+    font-size:0.7rem;
+    text-transform:uppercase;
+    letter-spacing:0.07em;
+    color:var(--amber-dark);
+    font-weight:700;
+    padding-top:14px;
+    border-bottom:1px solid var(--line);
+  }
+</style>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  document.querySelectorAll('.jumpnav a').forEach(function(a) {
+    a.addEventListener('click', function(e) {
+      e.preventDefault();
+      var id = this.getAttribute('href').replace('#','');
+      var el = document.getElementById(id);
+      if (el) el.scrollIntoView({behavior:'smooth'});
+    });
+  });
+});
+</script><body>
+<div class="wrap">
+
+<header class="top">
+<div>
+<div class="range">Jump to a market</div>
+<h1>Market Radar: Week 48-49, 2026 (25 Nov – 7 Dec 2026)</h1>
+<nav class="jumpnav">
+<a href="#philippines">Philippines</a>
+<a href="#malaysia">Malaysia</a>
+<a href="#indonesia">Indonesia</a>
+<a href="#thailand">Thailand</a>
+<a href="#vietnam">Vietnam</a>
+<a href="#south-korea">South Korea</a>
+<a href="#singapore" style="opacity:0.6;">Singapore</a>
+</nav>
+</div>
+<div class="sub">
+Auto-refreshed radar entries, 25 Nov – 7 Dec 2026 (Weeks 48-49)<br>
+Source: MarketResources country radar files (SharePoint)
+</div>
+</header>
+
+<div class="stats">
+<div class="stat"><div class="n">25</div><div class="l">Entries this period</div></div>
+<div class="stat"><div class="n">6</div><div class="l">Countries with activity</div></div>
+<div class="stat"><div class="n">8</div><div class="l">Distinct entry types</div></div>
+<div class="stat"><div class="n">1</div><div class="l">Quiet markets</div></div>
+</div>
+
+<div class="summary">
+<h2>Summary</h2>
+<ul>
+<li>In Malaysia, hyperscalers remain the anchor offtakers: Amazon was named as CRESS buyer for Solarvest's 114 MWac and TNB signed an MoU with Google, following DayOne earlier. Offtake credit is strong, but TNB is signing the biggest names itself (Google, Bridge, DayOne), so independent developers are competing with the utility for anchor buyers. The opening is second-tier data centres.</li>
+<li>In Indonesia, projects are on offer but terms are still missing: PLN offered 22 solar-plus-BESS projects, yet no tariff or tender terms have been published. Exports to Singapore remain blocked, with Bahlil asking 27 US cents/kWh, so domestic PLN offtake is the only open route.</li>
+<li>Across the region, storage is now standard in every bid: the Philippines requires 20% for 2 hours, Vietnam 10% for 2 hours, and Malaysia's firm CRESS 50% of export capacity for 4 hours. Battery cost and supply now decide who wins bids, not just the solar build. That helps developers already doing hybrids, but it raises capex everywhere.</li>
+</ul>
+</div>
+
+<div class="topics-head">
+<h2>Key Topics</h2>
+<p>Deeper cuts across this period's entries.</p>
+</div>
+
+<div class="topic">
+<div class="topic-num">Topic 1 · From Malaysia (Nov 16 – Dec 4)</div>
+<h3>Hyperscalers remain the anchor offtakers, and TNB is signing the biggest of them itself</h3>
+<p class="lead">Four corporate supply deals in the period name their buyers. Solarvest revealed Amazon Data Services Malaysia as the CRESS offtaker for its 114 MWac Negeri Sembilan project. TNB and Google signed a non-binding MoU to explore more CRESS supply, explicitly including round-the-clock clean energy and on-site or off-grid options, as Google plans US$15B for Selangor and Negeri Sembilan campuses. Bridge Data Centres' Ulu Tiram campus runs on a 400 MW long-term supply agreement with TNB, and Helios named Galaxy Venus Data Center as prospective buyer for its 1 GW Gua Musang park. Alongside DayOne at Bahau in November, the pattern is clear: data centres and hyperscalers are where CRESS demand sits, so offtake credit is strong. But three of the largest names (Google, Bridge, DayOne) are contracting with TNB itself, which leaves independent developers competing with the utility for anchor buyers; the opening is second-tier data centres. Several deals are also early: Solarvest has not yet awarded its EPCC, and Helios has not said how Kelantan power would reach Perak. For global context, S&amp;P Global's Global Corporate Clean Energy Procurement Market Briefing Q3 2026 (November 2026) finds data centres still led corporate procurement worldwide in Q3 even as volumes fell, with Google at the top of the buyer list.</p>
+<table class="rate-table wide">
+<thead><tr><th>Buyer</th><th>Supplier</th><th>Size</th><th>Stage</th><th>Entry</th></tr></thead>
+<tbody>
+<tr><td>US multinational tech company (unnamed)</td><td>G3nerasi Kinta (SD Guthrie, Gamuda, Gentari)</td><td>At least 680 MWac + 4-hour BESS, 21 years</td><td>Term sheet; BESC targeted Q1 2027</td><td>Sep 29</td></tr>
+<tr><td>Two data centres (unnamed)</td><td>Northern Solar</td><td>189 MWac + BESS</td><td>CRESS contracts awarded</td><td>Nov 6</td></tr>
+<tr><td>DayOne</td><td>TNB Renewables and IOI (Bahau)</td><td>Up to 500 MWac, 21 years</td><td>Development agreement</td><td>Nov 9</td></tr>
+<tr><td>Intel</td><td>Gading Kencana (CGPP)</td><td>43.12 MWp, about 53,000 RECs a year, 15 years</td><td>Operating since May 2026</td><td>Nov 16</td></tr>
+<tr><td>Galaxy Venus Data Center</td><td>Helios Solar (Gua Musang)</td><td>1 GW + 1.6 GWh BESS</td><td>Non-binding MoU</td><td>Nov 27</td></tr>
+<tr><td>Google</td><td>TNB</td><td>Not stated; round-the-clock clean energy</td><td>Non-binding MoU</td><td>Dec 4</td></tr>
+<tr><td>Bridge Data Centres (Ulu Tiram)</td><td>TNB</td><td>400 MW</td><td>Long-term supply agreement in place</td><td>Dec 4</td></tr>
+<tr><td>Amazon Data Services Malaysia</td><td>Solarvest</td><td>114 MWac</td><td>Offtaker named; EPCC not yet awarded</td><td>Dec 4</td></tr>
+</tbody>
+</table>
+<p class="lead" style="font-size:0.82rem;color:var(--muted);margin-top:10px;">All rows are from the Malaysia Radar file. Sizes are as each entry reports them and are not summed, since they mix MWac, MWp and MW of supply. The S&amp;P point is a paraphrased direction only; the full briefing is on the S&amp;P platform.</p>
+</div>
+
+<div class="topic">
+<div class="topic-num">Topic 2 · From Indonesia (Nov 30 – Dec 4)</div>
+<h3>Projects on offer, terms still missing</h3>
+<p class="lead">At New Asia Forum on 3 December, PLN offered investors 22 solar-plus-BESS projects worth about US$5.2B, plus hydro, geothermal and wind. Two of the named clusters, Madura-Sumenep and Gilimanuk, were already on September's list of IPP-ready projects, so these are the most advanced entry points. Participation routes are open: as an IPP, by partnering with PLN Indonesia Power or Nusantara Power, or through green financing, and the TBS deal (65% TBS, 35% PLN Nusantara Renewables) shows a private partner can hold control. But no tariff, tender schedule or terms have been published. The export route is no alternative for now: Bahlil is asking 27 US cents/kWh from Singapore, and talks have stalled on price. Domestic PLN offtake is the only open route.</p>
+<table class="rate-table wide">
+<thead><tr><th>Item</th><th>Size</th><th>Detail</th><th>Entry</th></tr></thead>
+<tbody>
+<tr><td>22 solar + BESS projects offered</td><td>About US$5.2B</td><td>Routes: IPP, partner with PLN Indonesia Power or Nusantara Power, or green financing</td><td>Dec 4</td></tr>
+<tr><td>First phase (whole programme)</td><td>55.4 GWp + 154.7 GWh</td><td>Rp 796.1T (about US$43.95B)</td><td>Dec 4</td></tr>
+<tr><td>Bali-Gilimanuk cluster</td><td>305 MWp / 1,002 MWh</td><td>On September&#x27;s IPP-ready list as 300 MWp</td><td>Dec 4; Sep 2</td></tr>
+<tr><td>Madura-Sumenep cluster</td><td>605 MWp / 1,934 MWh</td><td>On September&#x27;s IPP-ready list as 605 MWp with BESS</td><td>Dec 4; Sep 2</td></tr>
+<tr><td>Hydro / geothermal / wind offered</td><td>318 MW / 135 MW / 110 MW</td><td>About US$1.14B / US$340M / US$276M</td><td>Dec 4</td></tr>
+<tr><td>Mentari Nusantara 2</td><td>1.9 GWp</td><td>PLN subholdings capped at 30%</td><td>Nov 19</td></tr>
+<tr><td>TBS Energi venture with PLN NR</td><td>Rp 110B initial capital</td><td>TBS 65%, PLN Nusantara Renewables 35%</td><td>Nov 30</td></tr>
+<tr><td>Exports to Singapore</td><td>27 US cents/kWh asked</td><td>Talks stalled over price</td><td>Dec 3</td></tr>
+</tbody>
+</table>
+<p class="lead" style="font-size:0.82rem;color:var(--muted);margin-top:10px;">From the Indonesia Radar. The two lead clusters imply about 3.2 to 3.3 MWh of storage per MWp of solar (1,934 / 605 and 1,002 / 305); this is our calculation from the reported figures, not a stated PLN requirement.</p>
+</div>
+
+<div class="topic">
+<div class="topic-num">Topic 3 · Across the region (Philippines Dec 1, Vietnam Dec 5, plus earlier entries)</div>
+<h3>Storage is now standard in every bid</h3>
+<p class="lead">The Philippine ERC's Resolution No. 41 makes storage of at least 20% of capacity for 2 hours mandatory for new solar and wind of 10 MW and above, funded by the developer with no dedicated cost recovery. The same rules give that storage several revenue lines: a battery can earn from energy trading, ancillary services (including fast frequency reserve and grid-forming or virtual inertia support) and utility contracts at the same time, with separate metering and ERC audits so consumers are not charged twice. Transmission-owned storage is limited to a reserve-of-last-resort role, capped at 10% of each reserve requirement and barred from setting prices or trading, which leaves most of the ancillary market to private batteries. That puts the Philippines alongside Vietnam, where new utility solar must carry storage of 10% for 2 hours (restated this week in the 350 MW Hoa Son Suoi Ong 4 tender), and Malaysia, where firm CRESS supply needs storage of 50% of export capacity for 4 hours and LSS6 makes batteries mandatory. In Indonesia there is no stated ratio, but PLN's lead clusters on offer are solar-plus-storage. Battery cost and supply now decide who wins bids, not just the solar build. That helps developers already doing hybrids, but it raises capex everywhere. How storage is paid for still differs: Vietnam's tariff ceiling is higher for solar with storage, Malaysia charges firm CRESS supply a lower grid access fee, and the Philippines offers no dedicated recovery but lets storage stack revenues. Storage also does not escape grid limits: the ERC's Magat ruling leaves that battery curtailed until four transmission projects finish.</p>
+<table class="rate-table wide">
+<thead><tr><th>Market</th><th>Requirement</th><th>Applies to</th><th>How storage is paid for</th><th>Entry</th></tr></thead>
+<tbody>
+<tr><td>Philippines</td><td>At least 20% of AC capacity, 2 hours</td><td>New solar and wind of 10 MW and above; earlier awards and own-use exempt</td><td>No dedicated cost recovery; can stack energy trading, ancillary services and utility contracts</td><td>Dec 1</td></tr>
+<tr><td>Vietnam</td><td>At least 10% of capacity, 2 hours</td><td>New utility solar under PDP VIII</td><td>Higher ceiling: e.g. north ground-mounted 1,813.48 VND/kWh with BESS vs 1,591.02 without</td><td>May 29; Nov 9; Dec 5</td></tr>
+<tr><td>Malaysia (CRESS)</td><td>At least 50% of export capacity, 4 hours</td><td>Firm-supply CRESS projects</td><td>System access charge 18 sen/kWh for firm supply vs 40 sen non-firm</td><td>Sep 21; Oct 14</td></tr>
+<tr><td>Malaysia (LSS6)</td><td>1,250 MW BESS against 2,500 MW solar</td><td>LSS6 Packages 1 and 2</td><td>Within the LSS6 bid</td><td>Jul 16</td></tr>
+<tr><td>Indonesia</td><td>No stated ratio</td><td>PLN&#x27;s offered solar clusters pair solar with storage</td><td>Not published</td><td>Dec 4</td></tr>
+</tbody>
+</table>
+<p class="lead" style="font-size:0.82rem;color:var(--muted);margin-top:10px;">All rows are from the country Radar files. The list of Philippine revenue streams is from Energy-Storage.news reporting on the ERC rules (Dec 2026). The Malaysia firm-supply charge is the 14 sen rate plus the temporary 4 sen surcharge to end-2027 (Oct 14 entry).</p>
+</div>
+
+<div class="country-section" id="philippines">
+<div class="country-head"><h2>Philippines</h2><span class="count-pill">7 entries</span></div>
+<div class="subsection">
+<h4>Policy changes</h4>
+<div class="entry">
+<div class="date">Dec 2</div>
+<div>
+<h3>ERC Sets 2027 FIT-All Charge at PHP 0.1478/kWh, 26.5% Below the 2026 Rate and Below TransCo&#x27;s PHP 0.2154 Request</h3>
+<p>The ERC approved a 2027 Feed-in Tariff Allowance of PHP 0.1478/kWh, 26.5% below the PHP 0.2011/kWh applied in 2026. TransCo had sought PHP 0.2154, later revised to PHP 0.1805. A provisional PHP 0.3359/kWh has applied since August and falls to PHP 0.2450 in December, with excess collections returned to consumers. The FIT-All fund had disbursed PHP 255.99B (100% of dues) for 35,358 GWh as of 5 November. The ERC credits updated forecasts, verified plant data, lower administrative costs and the return of excess collections.</p>
+<a href="https://context.ph/?p=84262" target="_blank" rel="noopener">context.ph ↗</a>
+<details class="similar">
+<summary>Policy history<span class="kind">(3)</span></summary>
+<ul>
+<li><span class="sdate">2026-10-07</span> <a href="https://www.ngcp.ph/Attachment-Uploads/Customer%20Bulletin%20Nos-2026-10-07-09-59-21.%202026-52.pdf" target="_blank" rel="noopener">ERC Extends GEA-All Charge Suspension Through December 2026; Fund Balance PHP 556.9M</a></li>
+<li><span class="sdate">2026-08-03</span> <a href="https://www.philstar.com/business/2026/08/03/2546512/government-wants-higher-renewable-energy-charges-2027" target="_blank" rel="noopener">TransCo Seeks ERC Approval for Higher FIT-All Rate of PHP 0.2154/kWh in 2027</a></li>
+<li><span class="sdate">2026-07-15</span> <a href="https://www.pna.gov.ph/articles/1279638" target="_blank" rel="noopener">TransCo and IEMOP Sign MOA to Administer FIT-All and GEA-All Funds</a></li>
+</ul>
+</details>
+</div>
+</div>
+<div class="entry">
+<div class="date">Dec 1</div>
+<div>
+<h3>ERC Issues Energy Storage System Rules (Resolution No. 41, 2026): Solar and Wind of 10 MW and Above Must Add Storage Equal to at Least 20% of Capacity for 2 Hours</h3>
+<p>Resolution No. 41 sets the rules for energy storage and its grid participation, effective 15 days after publication. Solar and wind plants of 10 MW and above must integrate storage of at least 20% of AC nameplate capacity with at least 2 hours&#x27; duration, developer-funded with no dedicated cost recovery; projects awarded before DOE Circular DC2026-02-0008 and own-use installations are exempt. The transmission provider may own storage as regulated Transmission Storage Assets: directly owned, non-price-setting, barred from trading energy or bidding, with no queue priority, and its ancillary services capped at 10% of each frequency-related requirement. Revenue stacking is allowed.</p>
+<a href="https://www.erc.gov.ph/Files/Render/issuance/49866" target="_blank" rel="noopener">erc.gov.ph ↗</a>
+<details class="similar">
+<summary>Policy history<span class="kind">(3)</span></summary>
+<ul>
+<li><span class="sdate">2026-11-01</span> <a href="https://gulfnews.com/business/energy/manila-billionaire-henry-sy-jr-pitches-11-billion-10000mw-powerbank-to-cut-electricity-rates-will-govt-let-him-do-it-1.500731359" target="_blank" rel="noopener">NGCP Chairman Pitches PHP 700B, 10,000 MW Battery Buildout Within Five Years; 850 MW Under Project Airbag</a></li>
+<li><span class="sdate">2026-09-27</span> <a href="https://www.briefasia.com/article/philippines-advances-178-gw-power-projects-grid-impact-review" target="_blank" rel="noopener">DOE Endorses 137 Projects (17.8 GW) for Grid Impact Study in H1 2026; BESS Dominates with 85 Projects</a></li>
+<li><span class="sdate">2026-09-15</span> <a href="https://tribune.net.ph/2026/09/15/visayas-grid-under-yellow-and-red-alerts-battery-storage-proposed-to-ease-crisis" target="_blank" rel="noopener">Visayas Grid Logs 134 Alerts in 2026; DOE Mandates About 250 MW of BESS</a></li>
+</ul>
+</details>
+</div>
+</div>
+<div class="entry">
+<div class="date">Nov 28</div>
+<div>
+<h3>ERC Lets SN Aboitiz Power-Magat Own Connection Assets for 40 MW Magat BESS but Keeps Operation With NGCP; Discharge Curtailed Until Four Transmission Projects Complete</h3>
+<p>In a ruling signed 26 November, the ERC approved SN Aboitiz Power-Magat to develop and own the dedicated connection assets for the 40 MW Magat BESS (a 50 MVA 13.8/230 kV substation and about 0.1 km of cable), transferable to NGCP at fair market value if another user later needs them. It denied the developer the right to operate them; NGCP operates and maintains them. Discharge is subject to curtailment until four transmission projects complete: Ambuklao-Binga, Binga-San Manuel 230 kV, Magat-Santiago 230 kV reconductoring and Santiago-Nagsaag 500 kV. Cost is PHP 330.3M.</p>
+<a href="https://microgridmedia.com/magat-bess-ruling-connection-assets/" target="_blank" rel="noopener">microgridmedia.com ↗</a>
+<details class="similar">
+<summary>Policy history<span class="kind">(3)</span></summary>
+<ul>
+<li><span class="sdate">2026-10-05</span> <a href="https://tribune.net.ph/2026/10/05/erc-clears-grid-link-for-isabela-solar" target="_blank" rel="noopener">ERC Approves BKS Green Energy Authority to Develop Point-to-Point Transmission for Limbauan Solar Phase 2</a></li>
+<li><span class="sdate">2026-08-20</span> <a href="https://powerphilippines.com/erc-clears-grid-connection-facilities-for-22-mwp-bulacan-solar-project-to-meralco/" target="_blank" rel="noopener">ERC Approves San Ildefonso Alternative Energy to Own Grid Connection Facilities for 22 MWp Bulacan 2 Solar</a></li>
+<li><span class="sdate">2026-11-01</span> <a href="https://malaya.com.ph/business/business-news/ngcp-opposes-doe-rules-on-transmission-projects/" target="_blank" rel="noopener">NGCP Asks DOE to Withdraw Two Circulars Allowing Gencos and TransCo to Build Transmission</a></li>
+</ul>
+</details>
+</div>
+</div>
+</div>
+<div class="subsection">
+<h4>Competitor activity</h4>
+<div class="entry">
+<div class="date">Dec 3</div>
+<div>
+<h3>Citicore and Levanta Sign EPC and Turbine Supply Agreements With CEEC-SEPEC and Goldwind for 56 MW Camarines Sur Onshore Wind, Citicore&#x27;s First Wind Project</h3>
+<p>Citicore Wind Aklan, the JV of Citicore Renewable Energy and Actis-backed Levanta Renewables, signed a memorandum of agreement on 1 December for the 56 MW Camarines Sur onshore wind project. It covers an EPC arrangement with CEEC-SEPEC together with Goldwind International Philippines, and a separate turbine supply and services agreement with Goldwind. It is Citicore&#x27;s entry into wind. No construction dates or project cost were given.</p>
+<a href="https://context.ph/?p=84362" target="_blank" rel="noopener">context.ph ↗</a>
+<details class="similar">
+<summary>More like this<span class="kind">(3)</span></summary>
+<ul>
+<li><span class="sdate">2026-10-23</span> <a href="https://tribune.net.ph/2026/10/23/citicore-renewables-gets-p35b-vote-of-confidence-for-900-mwp-batangas-solar-projects" target="_blank" rel="noopener">Citicore Secures Record P35.014B Syndicated Financing for Five GEA-4 Solar Projects in Batangas</a></li>
+<li><span class="sdate">2026-09-25</span> <a href="https://punto.com.ph/citicore-hits-1-gw-renewable-energy-capacity-in-11th-year/" target="_blank" rel="noopener">Citicore Renewable Energy Reaches 1 GW Installed Capacity, Targets 5 GW in Five Years</a></li>
+<li><span class="sdate">2026-08-07</span> <a href="https://asian-power.com/project/news/levanta-breaks-ground-166-mwp-solar-project-in-ph" target="_blank" rel="noopener">Levanta Breaks Ground on 166 MWp Barotac Viejo Solar + 80 MWh BESS in Iloilo</a></li>
+</ul>
+</details>
+</div>
+</div>
+<div class="entry">
+<div class="date">Dec 1</div>
+<div>
+<h3>ACEN Targets About 500 MW of Solar in Zambales by H1 2027 Ahead of Possible Super El Niño, With 800 MW of BESS in Development</h3>
+<p>ACEN is targeting about 500 MW of solar capacity in Zambales in the first half of 2027, framed against the risk of a super El Niño, and has 800 MW of BESS in development there. The article also states ACEN RES holds more than 50% of the Green Energy Option Program market, without dating the ERC report behind that figure.</p>
+<a href="https://solarquarter.com/2026/12/01/acen-targets-500-mw-solar-project-completion-in-the-philippines-by-h1-2027-amid-el-nino-concerns/" target="_blank" rel="noopener">solarquarter.com ↗</a>
+<details class="similar">
+<summary>More like this<span class="kind">(3)</span></summary>
+<ul>
+<li><span class="sdate">2026-11-19</span> <a href="https://www.philstar.com/business/2026/11/19/2571083/doe-sees-merit-acens-surrender-re-deals" target="_blank" rel="noopener">DOE Backs ACEN&#x27;s Surrender of Nearly 5 GW of Solar and Wind Contracts</a></li>
+<li><span class="sdate">2026-09-05</span> <a href="https://business.inquirer.net/609301/acen-lends-units-p9b-for-solar-farm-bess/amp" target="_blank" rel="noopener">ACEN Extends PHP 9.24B in Corporate Loans to Fund 500 MW / 1,000 MWh SanMar BESS and 300 MWdc Palauig 2 Solar</a></li>
+<li><span class="sdate">2026-07-28</span> <a href="https://energynews.pro/en/acen-develops-948-mw-renewable-energy-hub-in-the-philippines" target="_blank" rel="noopener">ACEN Develops 948 MW Renewable Energy Hub in Zambales with 1,660 MWh BESS</a></li>
+</ul>
+</details>
+</div>
+</div>
+<div class="entry">
+<div class="date">Nov 30</div>
+<div>
+<h3>VinEnergo Breaks Ground on 126 MWp Sagay Solar in Negros Occidental With SunAsia Energy: First Project Under VinEnergo-DOE Cooperation Framework</h3>
+<p>VinEnergo broke ground on a 126 MWp solar plant in Sagay City, Negros Occidental, with Philippine developer SunAsia Energy, using elevated &quot;Solar on Stilts&quot; structures. It is the first project under VinEnergo&#x27;s cooperation framework with the DOE and part of a 422 MWp joint portfolio across Macabebe, Sagay and Silay. The framework MoU aims at more than 20 GW, with potential for up to 5 GW of baseload. No investment value or completion date was given.</p>
+<a href="https://solarquarter.com/2026/11/30/vinenergo-breaks-ground-on-126-mwp-solar-project-in-the-philippines/" target="_blank" rel="noopener">solarquarter.com ↗</a>
+<details class="similar">
+<summary>More like this<span class="kind">(3)</span></summary>
+<ul>
+<li><span class="sdate">2026-06-24</span> <a href="https://solarquarter.com/2026/06/24/philippines-to-add-422-mw-floating-solar-capacity-through-406-million-sunasia-vinenergo-partnership/" target="_blank" rel="noopener">Philippines to Add 422 MW Floating Solar via $406M SunAsia Energy–VinEnergo Partnership</a></li>
+<li><span class="sdate">2026-09-10</span> <a href="https://bworldonline.com/corporate/2026/09/10/775839/sunasia-thailands-gunkul-tie-up-on-p62-5-b-floating-solar-project/" target="_blank" rel="noopener">SunAsia Energy and Gunkul Partner on 1 GW Laguna Lake Floating Solar</a></li>
+<li><span class="sdate">2026-03-04</span> <a href="https://news.tuoitre.vn/vinenergo-launches-initial-10gw-renewable-energy-phase-part-of-100gw-global-ambition-103260304144443468.htm" target="_blank" rel="noopener">VinEnergo Launches 10 GW Initial RE Phase, Including 3.8 GW in the Philippines</a></li>
+</ul>
+</details>
+</div>
+</div>
+</div>
+<div class="subsection">
+<h4>Financing</h4>
+<div class="entry">
+<div class="date">Dec 4</div>
+<div>
+<h3>Security Bank Capital Arranged Nine Project-Finance Loans Totalling PHP 400B for More Than 6.23 GW of Renewables, Including PHP 151.6B Pakil Pumped Storage and PHP 150B MTerra Solar</h3>
+<p>Between 2025 and June 2026, Security Bank Capital arranged nine project-finance loans totalling PHP 400B for more than 6.23 GW of solar, wind and hydro. Key deals were PHP 151.6B for Ahunan Power&#x27;s 1,400 MW Pakil pumped storage, described as the largest RE financing to date, and co-arranging the PHP 150B MTerra Solar term loan (3,500 MW solar plus 4,500 MWh BESS). The article cites a DOE estimate of a US$153B energy funding need, including US$94.3B for renewables.</p>
+<a href="https://context.ph/?p=84487" target="_blank" rel="noopener">context.ph ↗</a>
+<details class="similar">
+<summary>More like this<span class="kind">(3)</span></summary>
+<ul>
+<li><span class="sdate">2026-10-23</span> <a href="https://tribune.net.ph/2026/10/23/citicore-renewables-gets-p35b-vote-of-confidence-for-900-mwp-batangas-solar-projects" target="_blank" rel="noopener">Citicore Secures Record P35.014B Syndicated Financing from BPI, LANDBANK and DBP</a></li>
+<li><span class="sdate">2026-08-28</span> <a href="https://solarquarter.com/2026/08/31/philippine-national-bank-backs-php-6-22-billion-solar-and-battery-storage-project-in-iloilo/" target="_blank" rel="noopener">Philippine National Bank Co-Finances PHP 6.215B Levanta 166 MWp Iloilo Solar+BESS</a></li>
+<li><span class="sdate">2026-07-30</span> <a href="https://www.renewableenergymagazine.com/pv_solar/vena-energy-reaches-financial-close-on-500-20260730" target="_blank" rel="noopener">Vena Energy Reaches Financial Close on 500 MWp Ixus Bugallon Solar: $310M From Eight Banks</a></li>
+</ul>
+</details>
+</div>
+</div>
+</div>
+<div class="empty-strip">
+<div class="strip-label">No entries this period</div>
+<div class="empty-grid">
+<div class="empty-card">
+<h4>PPAs &amp; MoUs</h4>
+<details class="pastentries">
+<summary>Past entries<span class="kind">(3)</span></summary>
+<ul>
+<li><span class="sdate">2026-11-09</span> <a href="https://insiderph.com/pepsi-philippines-taps-first-gen-to-expand-renewable-energy-use" target="_blank" rel="noopener">Pepsi-Cola Products Philippines Partners with First Gen for About 11.35 MW of Geothermal Power</a></li>
+<li><span class="sdate">2026-10-19</span> <a href="https://edge.pse.com.ph/downloadHtml.do?file_id=1981439" target="_blank" rel="noopener">ACEN RES to Supply 100% Renewable Energy to TUV Rheinland Philippines Under RCOA</a></li>
+<li><span class="sdate">2026-10-11</span> <a href="https://tradersunion.com/news/financial-news/show/3758617-jollibee-renewable-power-deal-philippines/" target="_blank" rel="noopener">Jollibee Group Expands Renewable Supply Agreement with First Gen to 189 Stores</a></li>
+</ul>
+</details>
+</div>
+<div class="empty-card">
+<h4>Markets</h4>
+<details class="pastentries">
+<summary>Past entries<span class="kind">(3)</span></summary>
+<ul>
+<li><span class="sdate">2026-11-01</span> <a href="https://malaya.com.ph/business/business-news/ngcp-opposes-doe-rules-on-transmission-projects/" target="_blank" rel="noopener">NGCP Asks DOE to Withdraw Two Circulars Allowing Gencos and TransCo to Build Transmission</a></li>
+<li><span class="sdate">2026-10-20</span> <a href="https://tribune.net.ph/2026/10/20/allhc-attracts-taiwanese-solar-firm" target="_blank" rel="noopener">Taiwan&#x27;s Suntoward Tech to Make Floating Solar Floats in Pampanga From Q1 2027</a></li>
+<li><span class="sdate">2026-09-27</span> <a href="https://www.briefasia.com/article/philippines-advances-178-gw-power-projects-grid-impact-review" target="_blank" rel="noopener">DOE Endorses 137 Projects (17.8 GW) for Grid Impact Study in H1 2026</a></li>
+</ul>
+</details>
+</div>
+</div>
+</div>
+</div>
+<div class="country-section" id="malaysia">
+<div class="country-head"><h2>Malaysia</h2><span class="count-pill">7 entries</span></div>
+<div class="subsection">
+<h4>Competitor activity</h4>
+<div class="entry">
+<div class="date">Dec 1</div>
+<div>
+<h3>Cypark Wins RM250M EPCC Contract for 99.99 MWac LSS PETRA 5+ Solar in Port Dickson, Completion 29 February 2028; Order Book Rises to RM2.65B</h3>
+<p>Cypark&#x27;s subsidiary accepted a letter of award from SunPark (Pasir Panjang) for EPCC works on a 99.99 MWac LSS PETRA 5+ plant in Port Dickson, Negeri Sembilan, worth RM250M over 16 months with completion on 29 February 2028. SunPark is 51% Sunview Asset Management and 49% Cypark Renewable Energy. Cypark&#x27;s order book rises to RM2.65B from RM2B at end-July.</p>
+<a href="https://www.businesstoday.com.my/2026/12/01/cypark-secures-rm250-million-solar-contract-in-negeri-sembilan/" target="_blank" rel="noopener">businesstoday.com.my ↗</a>
+<details class="similar">
+<summary>More like this<span class="kind">(3)</span></summary>
+<ul>
+<li><span class="sdate">2026-11-20</span> <a href="https://solarquarter.com/2026/11/20/mn-holdings-secures-rm1-12-billion-contract-for-400-mw-solar-projects-in-malaysia/" target="_blank" rel="noopener">MN Holdings Wins RM1.123B Lump-Sum EPCC Contract for Two LSS PETRA 5+ Projects in Kemaman</a></li>
+<li><span class="sdate">2026-10-05</span> <a href="https://www.businesstoday.com.my/2026/10/05/good-start-for-samaiden-with-rm300-million-project-win-cress-contract-next/" target="_blank" rel="noopener">Samaiden Secures ~RM300M EPCC Contract for 99.99 MWac LSS5+ Solar Project</a></li>
+<li><span class="sdate">2026-04-03</span> <a href="https://solarquarter.com/2026/04/03/sunview-consortium-secures-rm1-96-billion-contract-for-595-mw-floating-solar-project-in-malaysia/" target="_blank" rel="noopener">Sunview-Cypark Consortium Secures RM1.96B EPCC Contract for 595 MW Floating Solar at Kenyir Lake</a></li>
+</ul>
+</details>
+</div>
+</div>
+<div class="entry">
+<div class="date">Nov 27</div>
+<div>
+<h3>Reservoir Link to Sell 27 NEM Rooftop Solar Systems (10.6 MWp) to Virent Energy for an Indicative RM51.5M</h3>
+<p>Reservoir Link plans to dispose of 27 NEM rooftop PV systems totalling 10.6 MWp to Virent Energy for an indicative RM51.5M, subject to due diligence and valuation, with a 10% deposit (RM5.15M). The deal needs shareholder approval at an EGM and offtaker consents; the APA is due within two months and completion within three months of signing. The highest percentage ratio is about 105.39%. The stated rationale is to unlock value and add flexibility.</p>
+<a href="https://www.nst.com.my/business/corporate/2026/11/1587031/reservoir-link-sells-106mw-solar-assets-rm515mil" target="_blank" rel="noopener">nst.com.my ↗</a>
+<details class="similar">
+<summary>More like this<span class="kind">(3)</span></summary>
+<ul>
+<li><span class="sdate">2026-10-01</span> <a href="https://theedgemalaysia.com/node/820165" target="_blank" rel="noopener">MBSB Bank Provides RM66.35M Financing to GO Energy for Solar PV at UiTM Campuses and BHPetrol Stations</a></li>
+<li><span class="sdate">2026-09-22</span> <a href="https://www.nst.com.my/business/corporate/2026/09/1538452/ogx-group-ventures-renewable-energy-targets-data-centre-market" target="_blank" rel="noopener">OGX Group Enters Renewable Energy as HYXI Distributor for BESS, Inverters and Batteries</a></li>
+<li><span class="sdate">2026-08-21</span> <a href="https://www.businesstoday.com.my/2026/08/21/mcdonalds-tnb-expand-clean-energy-initiatives-across-51-outlets-including-penang/" target="_blank" rel="noopener">McDonald&#x27;s Malaysia and TNB Expand Rooftop Solar and Green Electricity Tariff Partnership</a></li>
+</ul>
+</details>
+</div>
+</div>
+</div>
+<div class="subsection">
+<h4>PPAs &amp; MoUs</h4>
+<div class="entry">
+<div class="date">Dec 4</div>
+<div>
+<h3>Solarvest Names Amazon Data Services Malaysia as Offtaker of 114 MWac Negeri Sembilan Solar Project Under CRESS</h3>
+<p>Solarvest identified Amazon Data Services Malaysia as the offtaker of its 114 MWac solar project in Negeri Sembilan under CRESS. The project value is not yet finalised because the EPCC contract has not been awarded.</p>
+<a href="https://www.businesstoday.com.my/2026/12/04/solarvest-reveals-amazon-as-company-behind-power-purchase-agreement/" target="_blank" rel="noopener">businesstoday.com.my ↗</a>
+<details class="similar">
+<summary>More like this<span class="kind">(3)</span></summary>
+<ul>
+<li><span class="sdate">2025-09-23</span> <a href="https://www.saurenergy.asia/malaysia-brookfield-solarvest-partner-on-1-5-gw-solar-bess/" target="_blank" rel="noopener">Brookfield and Solarvest Partner on At Least 1.5 GW of Solar + BESS in Malaysia</a></li>
+<li><span class="sdate">2026-11-09</span> <a href="https://solarbytes.info/india-bytes/tnb-ioi-500-mwac-solar-1000-mwh-bess-cress-project-bahau-malaysia-2026-12796469" target="_blank" rel="noopener">TNB Renewables and IOI to Develop 500 MWac Solar with 250 MW / 1,000 MWh BESS in Bahau; DayOne Expected to Offtake Under CRESS</a></li>
+<li><span class="sdate">2026-11-06</span> <a href="https://renewablewatch.in/news/northern-solar-secures-solar-and-battery-storage-contracts-for-malaysia-data-centres-12788582" target="_blank" rel="noopener">Northern Solar Secures Two CRESS Contracts Totalling 189 MWac Solar with BESS for Two Data Centres</a></li>
+</ul>
+</details>
+</div>
+</div>
+<div class="entry">
+<div class="date">Dec 4</div>
+<div>
+<h3>TNB and Google Sign Non-Binding MoU to Explore Additional Renewable Supply Under CRESS and Round-the-Clock Clean Energy; Google Plans US$15B for Selangor and Negeri Sembilan Data Centres</h3>
+<p>TNB and Google signed a non-binding MoU on 30 November to explore additional renewable energy for Google under CRESS. It covers round-the-clock clean energy and on-site or off-grid options, plus Google AI and cybersecurity support for the TNB grid. Google plans US$15B in 2027-2028 for data centre campuses in Selangor and Negeri Sembilan.</p>
+<a href="https://solarquarter.com/2026/12/04/tenaga-nasional-and-google-explore-renewable-energy-and-ai-partnership-in-malaysia/" target="_blank" rel="noopener">solarquarter.com ↗</a>
+<details class="similar">
+<summary>More like this<span class="kind">(3)</span></summary>
+<ul>
+<li><span class="sdate">2025-12-16</span> <a href="https://totalenergies.com/news/press-releases/malaysia-totalenergies-signs-new-renewable-power-agreement-google-supply-data" target="_blank" rel="noopener">TotalEnergies Signs 21-Year Solar PPA with Google for Malaysia Data Centres</a></li>
+<li><span class="sdate">2025-12-15</span> <a href="https://www.shizenenergy.net/en/2025/12/15/se_signs_ppa_google_in_malaysia/" target="_blank" rel="noopener">Shizen Energy Signs CGPP Solar PPA with Google in Malaysia</a></li>
+<li><span class="sdate">2026-11-11</span> <a href="https://theedgemalaysia.com/node/825311" target="_blank" rel="noopener">Malaysia Plans Separate Wholesale Electricity Market for Large Consumers Including Data Centres</a></li>
+</ul>
+</details>
+</div>
+</div>
+<div class="entry">
+<div class="date">Dec 4</div>
+<div>
+<h3>Bridge Data Centres&#x27; Ulu Tiram Campus Has a 400 MW Long-Term Supply Agreement With TNB, Described as the First Implemented Bilateral Corporate RE Arrangement</h3>
+<p>Bridge Data Centres&#x27; Ulu Tiram campus in Johor has a 400 MW long-term supply agreement with TNB, described as the first implemented bilateral corporate RE arrangement under the corporate scheme. The campus also runs a water reclamation plant that the company says cuts potable water use by up to 40%. The article does not mention solar.</p>
+<a href="https://w.media/?p=45857" target="_blank" rel="noopener">w.media ↗</a>
+<details class="similar">
+<summary>More like this<span class="kind">(3)</span></summary>
+<ul>
+<li><span class="sdate">2026-10-14</span> <a href="https://theedgemalaysia.com/node/821755" target="_blank" rel="noopener">CRESS System Access Charge Revised Up to 18 Sen/kWh; Only One CRESS Project (HLGY Energy/Bridge Data Centres, Kedah) in Advanced Construction</a></li>
+<li><span class="sdate">2026-10-02</span> <a href="https://theedgemalaysia.com/node/820314" target="_blank" rel="noopener">Mah Sing and Kinergy Sign Term Sheet to Evaluate Captive Power and CRESS for Data Centre Sites</a></li>
+<li><span class="sdate">2026-06-15</span> <a href="https://www.thefastmode.com/technology-solutions/49022-dayone-data-centers-signs-landmark-renewable-energy-agreements-with-tnb-in-malaysia" target="_blank" rel="noopener">DayOne Signs 1.5 GWp Solar + 2.2 GWh BESS CRESS Agreements with TNB Renewables and GenCo</a></li>
+</ul>
+</details>
+</div>
+</div>
+<div class="entry">
+<div class="date">Nov 27</div>
+<div>
+<h3>Helios Solar and Galaxy Venus Data Center Sign Non-Binding MoU for a Proposed Perak Data Centre; Helios Names GDC as Prospective Offtaker for 1 GW Gua Musang Solar Park</h3>
+<p>Helios Solar and Galaxy Venus Data Center (GDC, owned by Hoyinn Technologies) signed a non-binding MoU to explore renewable supply for a proposed data centre in Perak. Helios named GDC as a prospective offtaker for its 1 GW Helios Solar Park in Gua Musang, Kelantan (about 3,000 acres, COD 2028-2029, 1.6 GWh BESS). Helios&#x27;s pipeline is about 380 MW. The article does not explain how power would reach Perak from Kelantan.</p>
+<a href="https://bebeez.eu/2026/11/27/helios-solar-and-galaxy-venus-data-center-sign-mou-to-explore-solar-supply-for-data-center-in-perak-malaysia/" target="_blank" rel="noopener">bebeez.eu ↗</a>
+<details class="similar">
+<summary>More like this<span class="kind">(3)</span></summary>
+<ul>
+<li><span class="sdate">2026-10-16</span> <a href="https://www.eqs-news.com/news/corporate/helios-solar-ag-signs-mou-to-accelerate-delivery-of-renewable-energy-data-centre-and-infrastructure-projects-across-asia-and-europe/bbd8c182-21e9-4b21-9413-20b881dbaee6_en" target="_blank" rel="noopener">Helios Signs Non-Binding MOU with Keong Hong for Solar, BESS and Data Centre Projects</a></li>
+<li><span class="sdate">2026-09-30</span> <a href="https://www.tradingview.com/news/eqs:0901ac2bc094b:0-helios-solar-ag-advances-1-gw-malaysian-solar-project-with-capital-markets-and-offtake-framework/" target="_blank" rel="noopener">Helios Solar Appoints Consultants and Partners KLDX to Advance 1 GW / 1,600 MWh Gua Musang Solar Park</a></li>
+<li><span class="sdate">2026-10-13</span> <a href="https://theedgemalaysia.com/node/821622" target="_blank" rel="noopener">Deputy Energy Minister Proposes Requiring Data Centre Operators to Self-Generate Power</a></li>
+</ul>
+</details>
+</div>
+</div>
+<div class="entry">
+<div class="date">Nov 16</div>
+<div>
+<h3>Gading Kencana and Intel Sign 15-Year REC Partnership for 43.12 MWp CGPP Solar Farm in Bikam, Perak (RM136M, About 53,000 RECs a Year)</h3>
+<p>Gading Kencana&#x27;s 43.12 MWp CGPP solar farm in Bikam, Perak sells RECs to Intel under a 15-year deal of about 53,000 RECs a year. The project cost RM136M on 106 acres, generates about 61.19 million kWh a year and reached COD in May 2026. It was launched by Deputy PM Fadillah, who cited the 70% RE by 2050 target.</p>
+<a href="https://thesun.my/business/gading-kencana-intel-forge-15-year-renewable-energy-partnership/" target="_blank" rel="noopener">thesun.my ↗</a>
+<details class="similar">
+<summary>More like this<span class="kind">(3)</span></summary>
+<ul>
+<li><span class="sdate">2026-08-21</span> <a href="https://energynews.pro/en/founder-group-secures-15-million-epcc-solar-subcontract-in-malaysias-kedah" target="_blank" rel="noopener">Founder Energy Secures EPCC Subcontract for 29.99 MWac CGPP Solar Facility in Kedah</a></li>
+<li><span class="sdate">2026-03-10</span> <a href="https://solarquarter.com/2026/03/10/founder-group-secures-rm16-million-deal-to-build-large-scale-solar-plant-under-malaysias-corporate-green-power-programme/" target="_blank" rel="noopener">Founder Group Secures RM16M EPCC Contract for 25.4 MW CGPP Plant (~53,000 RECs a Year)</a></li>
+<li><span class="sdate">2025-12-15</span> <a href="https://www.shizenenergy.net/en/2025/12/15/se_signs_ppa_google_in_malaysia/" target="_blank" rel="noopener">Shizen Energy Signs CGPP Solar PPA with Google in Malaysia</a></li>
+</ul>
+</details>
+</div>
+</div>
+</div>
+<div class="empty-strip">
+<div class="strip-label">No entries this period</div>
+<div class="empty-grid">
+<div class="empty-card">
+<h4>Policy changes</h4>
+<details class="pastentries">
+<summary>Past entries<span class="kind">(3)</span></summary>
+<ul>
+<li><span class="sdate">2026-11-14</span> <a href="https://lifenewsagency.com/petra-and-energy-commission-study-tiered-electricity-fuel-charge-from-2027/" target="_blank" rel="noopener">PETRA and Energy Commission Study Tiered Automatic Fuel Adjustment From 2027</a></li>
+<li><span class="sdate">2026-11-11</span> <a href="https://theedgemalaysia.com/node/825311" target="_blank" rel="noopener">Malaysia Plans Separate Wholesale Electricity Market for Large Consumers Including Data Centres</a></li>
+<li><span class="sdate">2026-10-14</span> <a href="https://theedgemalaysia.com/node/821755" target="_blank" rel="noopener">CRESS System Access Charge Revised Up to 18 Sen/kWh</a></li>
+</ul>
+</details>
+</div>
+<div class="empty-card">
+<h4>Financing</h4>
+<details class="pastentries">
+<summary>Past entries<span class="kind">(3)</span></summary>
+<ul>
+<li><span class="sdate">2026-11-13</span> <a href="https://www.prnewswire.com/apac/news-releases/projek-fotovolta-solar-lss5-malaysia-berjaya-dimeterai-302939111.html" target="_blank" rel="noopener">CPECC and Jaks Resources Sign Financing Ceremony for LSS5+ Solar Project, Standard Chartered Leads</a></li>
+<li><span class="sdate">2026-10-26</span> <a href="https://theedgemalaysia.com/node/823240" target="_blank" rel="noopener">Maybank, DBS and IFC Sign Memorandum with Ditrolic Energy on Financing Framework for US$6B SJREC</a></li>
+<li><span class="sdate">2026-10-01</span> <a href="https://theedgemalaysia.com/node/820165" target="_blank" rel="noopener">MBSB Bank Provides RM66.35M Financing to GO Energy for Solar PV</a></li>
+</ul>
+</details>
+</div>
+<div class="empty-card">
+<h4>Markets</h4>
+<details class="pastentries">
+<summary>Past entries<span class="kind">(3)</span></summary>
+<ul>
+<li><span class="sdate">2026-10-27</span> <a href="https://theedgemalaysia.com/node/823447" target="_blank" rel="noopener">TNB Pledges to Connect Ministry-Approved Data Centres to the Grid Within One Year</a></li>
+<li><span class="sdate">2026-10-20</span> <a href="https://www.thestar.com.my/news/nation/2026/10/20/123gw-energy-capacity-approved-for-data-centres-as-of-august-parliament-told" target="_blank" rel="noopener">Malaysia Has Approved 12.3 GW of Electricity Supply Capacity for Data Centres as of August</a></li>
+<li><span class="sdate">2026-10-02</span> <a href="https://theedgemalaysia.com/node/820314" target="_blank" rel="noopener">Mah Sing and Kinergy Sign Term Sheet to Evaluate Captive Power and CRESS for Data Centre Sites</a></li>
+</ul>
+</details>
+</div>
+</div>
+</div>
+</div>
+<div class="country-section" id="indonesia">
+<div class="country-head"><h2>Indonesia</h2><span class="count-pill">4 entries</span></div>
+<div class="subsection">
+<h4>Policy changes</h4>
+<div class="entry">
+<div class="date">Dec 4</div>
+<div>
+<h3>PLN Offers 22 Solar-plus-BESS Projects Worth About US$5.2B at New Asia Forum 2026, Alongside Hydro, Geothermal and Wind Projects</h3>
+<p>At New Asia Forum 2026 (Bali, 3 December), PLN offered investors 22 solar-plus-BESS projects worth about US$5.2B. The first phase is 55.4 GWp plus 154.7 GWh, Rp 796.1T (about US$43.95B) in total. Clusters include Bali-Gilimanuk (305 MWp / 1,002 MWh) and Madura-Sumenep (605 MWp / 1,934 MWh). PLN also offered 6 hydro projects (318 MW, about US$1.14B), 2 geothermal (135 MW, US$340M) and 2 Aceh wind projects (110 MW, US$276M). Investors can take part as an IPP, by partnering with PLN Indonesia Power or Nusantara Power, or via green financing. The article does not explain how the US$5.2B and US$43.95B figures relate.</p>
+<a href="https://listrikindonesia.com/detail/21978/pln-tawarkan-22-proyek-plts-dan-bess-incar-investasi-usd52-miliar" target="_blank" rel="noopener">listrikindonesia.com ↗</a>
+<details class="similar">
+<summary>Policy history<span class="kind">(3)</span></summary>
+<ul>
+<li><span class="sdate">2026-11-19</span> <a href="https://ecobiz.asia/pln-prepares-1-9-gwp-mentari-nusantara-2-solar-procurement-programme/" target="_blank" rel="noopener">PLN Prepares 1.9 GWp Mentari Nusantara 2 Solar Procurement; Subholdings Capped at 30%</a></li>
+<li><span class="sdate">2026-09-02</span> <a href="https://solarquarter.com/2026/09/02/indonesia-launches-100-gwp-solar-program-opens-4-7-gwp-tender-pipeline/" target="_blank" rel="noopener">Indonesia Launches 100 GWp Solar Programme: 4.7 GWp IPP-Ready Pipeline Including Madura 605 MWp and Gilimanuk 300 MWp</a></li>
+<li><span class="sdate">2026-04-30</span> <a href="https://www.enerdata.net/publications/daily-energy-news/indonesias-pt-pln-launches-tender-12-gw-solar-capacity.html" target="_blank" rel="noopener">PLN Launches 1,225 MW Mentari Nusantara I Solar Tender via GIGA ONE Bundled Procurement</a></li>
+</ul>
+</details>
+</div>
+</div>
+</div>
+<div class="subsection">
+<h4>Competitor activity</h4>
+<div class="entry">
+<div class="date">Nov 30</div>
+<div>
+<h3>TBS Energi&#x27;s Subsidiary Takes 65% of New Renewable Energy Venture With PLN Nusantara Renewables (Initial Capital Rp 110B, About US$5.98M)</h3>
+<p>TOBA subsidiary PT WWE holds 65% and PLN Nusantara Renewables 35% of PT Tirta Nusantara Sumedang Energi. Initial capital is Rp 110B (US$5.98M): Rp 71.5B from WWE and Rp 38.5B from PLN NR. The shareholders&#x27; agreement was signed on 27 November and takes effect on approval by the law minister.</p>
+<a href="https://indonesiabusinesspost.com/7950/corporate-affairs/tbs-energi-takes-65-stake-in-us-5-98m-renewable-energy-venture-with-pln" target="_blank" rel="noopener">indonesiabusinesspost.com ↗</a>
+<details class="similar">
+<summary>More like this<span class="kind">(3)</span></summary>
+<ul>
+<li><span class="sdate">2026-02-23</span> <a href="https://www.waterpowermagazine.com/news/construction-begins-on-karangkates-floating-solar-plant-at-indonesian-dam/" target="_blank" rel="noopener">Construction Begins on 100 MWac Karangkates Floating Solar (PLN Nusantara Renewables, GD Power, PJT I)</a></li>
+<li><span class="sdate">2026-11-19</span> <a href="https://www.aiib.org/en/projects/details/2026/approved/indonesia-proyek-hijaunesia-staple-financing-gajahmungkur-100-mw-floating-solar-pv-project.html" target="_blank" rel="noopener">AIIB Approves USD 21M for 100 MW Gajahmungkur Floating Solar, Sponsored by PLN Indonesia Power Renewables and GCL</a></li>
+<li><span class="sdate">2026-06-26</span> <a href="https://www.petromindo.com/news/article/affirma-capital-acquires-indonesia-renewable-energy-platform-for-us-35-million" target="_blank" rel="noopener">Affirma Capital Acquires Indonesian Renewable Platform Bright Nusantara Energy for USD 35M</a></li>
+</ul>
+</details>
+</div>
+</div>
+</div>
+<div class="subsection">
+<h4>Financing</h4>
+<div class="entry">
+<div class="date">Nov 27</div>
+<div>
+<h3>Vena Energy Secures US$113M Green Loan From BNP Paribas and Standard Chartered to Refinance Five Operating Indonesian Wind and Solar Projects (114 MW)</h3>
+<p>Vena Energy secured a US$113M green loan from BNP Paribas and Standard Chartered to refinance five operating projects totalling 114 MW: the 72 MW Tolo wind project plus four solar projects in North Sulawesi and West Nusa Tenggara. Tenors run up to 17.5 years at fixed rates (rate not disclosed). The article links the loan to INA&#x27;s November investment in Vena&#x27;s 2.8 GW portfolio across Indonesia and the Philippines.</p>
+<a href="https://www.pv-tech.org/vena-energy-us113-million-loan-114mw-indonesia-portfolio/" target="_blank" rel="noopener">pv-tech.org ↗</a>
+<details class="similar">
+<summary>More like this<span class="kind">(3)</span></summary>
+<ul>
+<li><span class="sdate">2026-11-11</span> <a href="https://technode.global/2026/11/11/ina-backs-venas-renewable-energy-projects-in-indonesia-and-the-philippines/" target="_blank" rel="noopener">Indonesia Investment Authority Invests in Vena Group&#x27;s 2.8 GW Solar and Wind Portfolio</a></li>
+<li><span class="sdate">2026-01-06</span> <a href="https://solarquarter.com/2026/01/06/indonesias-pasuruan-100-mw-solar-project-secures-usd-21-million-financing-for-clean-energy-expansion/" target="_blank" rel="noopener">AIIB Approves USD 21M for Pasuruan 100 MW Solar (PLN Indonesia Power Renewables and Vena)</a></li>
+<li><span class="sdate">2026-09-17</span> <a href="https://indonesiabusinesspost.com/7373/business-and-investment/ministry-reports-no-wind-power-investments-in-indonesia" target="_blank" rel="noopener">ESDM Reports Zero New Wind Investments; Only Sidrap and Tolo Operating</a></li>
+</ul>
+</details>
+</div>
+</div>
+</div>
+<div class="subsection">
+<h4>Markets</h4>
+<div class="entry">
+<div class="date">Dec 3</div>
+<div>
+<h3>Energy Minister Bahlil Says Indonesia Can Supply Singapore Power but at 27 US Cents/kWh; Talks Stalled Over Price</h3>
+<p>Speaking at a Lemhannas seminar on 2 December, Energy Minister Bahlil Lahadalia said Indonesia could supply electricity to Singapore but at 27 cents, adding that he had advised the President to set a high price. Export talks have stalled over price. The article converts 27 cents to about Rp 4,969/kWh.</p>
+<a href="https://indonesiabusinesspost.com/7979/energy-and-resources/indonesia-proposes-us-0-27-per-kwh-for-electricity-exports-to-singapore" target="_blank" rel="noopener">indonesiabusinesspost.com ↗</a>
+<details class="similar">
+<summary>More like this<span class="kind">(3)</span></summary>
+<ul>
+<li><span class="sdate">2026-11-17</span> <a href="https://app.dealroom.co/news/note/tnb-aura-backs-era-s-400-mw-solar-export-push-to-singapore" target="_blank" rel="noopener">TNB Aura Invests in Equator Renewables Asia, Pursuing a 400 MW Solar Export Licence to Singapore</a></li>
+<li><span class="sdate">2026-10-26</span> <a href="https://jakartaglobe.id/business/indonesias-singapore-electricity-export-wont-happen-anytime-soon" target="_blank" rel="noopener">Indonesia Energy Minister Doubts Singapore Power Exports Will Happen in the Near Future</a></li>
+<li><span class="sdate">2026-10-19</span> <a href="https://indonesiabusinesspost.com/7626/energy-and-resources/indonesian-power-exports-to-singapore-stalled-over-pricing-dispute-says-minister-bahlil" target="_blank" rel="noopener">Indonesia Power Exports to Singapore Stalled on Pricing; Seven Companies Hold Conditional Approvals for About 3.4 GW</a></li>
+</ul>
+</details>
+</div>
+</div>
+</div>
+<div class="empty-strip">
+<div class="strip-label">No entries this period</div>
+<div class="empty-grid">
+<div class="empty-card">
+<h4>PPAs &amp; MoUs</h4>
+<details class="pastentries">
+<summary>Past entries<span class="kind">(3)</span></summary>
+<ul>
+<li><span class="sdate">2026-11-21</span> <a href="https://en.antaranews.com/news/444259/indonesias-pln-signs-six-power-purchase-agreements-at-cop31" target="_blank" rel="noopener">PLN Signs Six PPAs and Two Letters of Intent at COP31</a></li>
+<li><span class="sdate">2026-09-16</span> <a href="https://www.edb.gov.sg/en/news-and-insights/tuas-power-to-buy-green-energy-from-12-3b-solar-plants-near-batam-from-2027" target="_blank" rel="noopener">Tuas Power Signs PPA to Buy Green Electricity from Solar Projects Near Batam</a></li>
+<li><span class="sdate">2026-09-01</span> <a href="https://ipol.id/2026/09/pln-emi-dan-ajinomoto-perkuat-kolaborasi-energi-bersih-melalui-pembelian-rec/" target="_blank" rel="noopener">PLN Energi Mas Indonesia and Ajinomoto Indonesia Sign REC Purchase Agreement</a></li>
+</ul>
+</details>
+</div>
+</div>
+</div>
+</div>
+<div class="country-section" id="thailand">
+<div class="country-head"><h2>Thailand</h2><span class="count-pill">2 entries</span></div>
+<div class="subsection">
+<h4>Competitor activity</h4>
+<div class="entry">
+<div class="date">Dec 4</div>
+<div>
+<h3>Gulf Energy With EGCO and Yanhee Develops Five Thai Ground-Mounted Solar Projects Totalling 167.6 MW in Ratchaburi, Suphanburi and Kanchanaburi, COD 2028 to 2030</h3>
+<p>Five ground-mounted solar projects totalling 167.6 MW are planned in Ratchaburi, Suphanburi and Kanchanaburi. A 48.6 MW SPP project sells to EGAT; the remaining 119 MW is SPP/VSPP supplying EGAT and PEA. Construction is phased from 2027 with COD between 2028 and 2030. The article gives no stakes or investment value.</p>
+<a href="https://www.ad-hoc-news.de/boerse/news/nebenwerte/gulf-energy-stock-expands-thai-solar-portfolio-with-egco/70620084" target="_blank" rel="noopener">ad-hoc-news.de ↗</a>
+<details class="similar">
+<summary>More like this<span class="kind">(3)</span></summary>
+<ul>
+<li><span class="sdate">2026-11-01</span> <a href="https://www.ad-hoc-news.de/boerse/news/nebenwerte/gulf-energy-stock-in-focus-after-45-mw-thai-solar-acquisition/70440377" target="_blank" rel="noopener">Gulf Renewable Energy Acquires 50% of Ubon Wealth 1: Two FiT Solar Farms (90 MW)</a></li>
+<li><span class="sdate">2026-02-10</span> <a href="https://www.saurenergy.asia/thailand-gulf-secures-thb-60-billion-financing-for-clean-energy-pipeline/" target="_blank" rel="noopener">GULF Secures THB 60B Financing for 939 MW Clean Energy Pipeline</a></li>
+<li><span class="sdate">2025-12-16</span> <a href="https://solarquarter.com/2025/12/16/gulf-development-commissions-two-utility-scale-solar-farms-in-thailand-adding-109-7-mw-of-contracted-renewable-capacity/" target="_blank" rel="noopener">Gulf Commissions Two Solar Farms Adding 109.7 MW of Contracted Capacity</a></li>
+</ul>
+</details>
+</div>
+</div>
+</div>
+<div class="subsection">
+<h4>PPAs &amp; MoUs</h4>
+<div class="entry">
+<div class="date">Nov 30</div>
+<div>
+<h3>BCPG Partners With Asian Institute of Technology on 8.0 MW Floating Solar and 25 MWh BESS, 20-Year Contract, COD Q4 2027</h3>
+<p>BCPG will invest in, develop and operate 8.0 MW of floating solar plus a 25 MWh BESS at the Asian Institute of Technology under a 20-year contract, with COD in Q4 2027, about 10,000 MWh a year of generation and about 5,000 tCO2e of annual savings. It builds on a 1.5 MW rooftop system installed in 2023, taking AIT&#x27;s total to 9.5 MW.</p>
+<a href="https://www.kaohooninternational.com/markets/595776" target="_blank" rel="noopener">kaohooninternational.com ↗</a>
+<details class="similar">
+<summary>More like this<span class="kind">(3)</span></summary>
+<ul>
+<li><span class="sdate">2025-12-17</span> <a href="https://powerphilippines.com/berde-renewables-expands-in-thailand-with-30-mw-university-solar-project/" target="_blank" rel="noopener">Berde Renewables Secures 30 MW University Solar Project in Thailand</a></li>
+<li><span class="sdate">2026-09-23</span> <a href="https://solarquarter.com/2026/09/23/b-grimm-power-and-amata-advance-42-5-mwp-floating-solar-project-in-thailand/" target="_blank" rel="noopener">B.Grimm Power and AMATA Launch 42.5 MWp Floating Solar at Amata City Chonburi</a></li>
+<li><span class="sdate">2026-11-03</span> <a href="https://www.thestorythailand.com/en/banpu-next-targets-300mw/" target="_blank" rel="noopener">Banpu NEXT Targets Over 300 MW of Clean Power Capacity in Thailand by 2030</a></li>
+</ul>
+</details>
+</div>
+</div>
+</div>
+<div class="empty-strip">
+<div class="strip-label">No entries this period</div>
+<div class="empty-grid">
+<div class="empty-card">
+<h4>Policy changes</h4>
+<details class="pastentries">
+<summary>Past entries<span class="kind">(3)</span></summary>
+<ul>
+<li><span class="sdate">2026-10-01</span> <a href="https://www.nationthailand.com/news/policy/40071762" target="_blank" rel="noopener">Thailand Data Centre Policy Committee Approves Separate Legal Definition for Data Centres, Two-Tier Electricity Pricing</a></li>
+<li><span class="sdate">2026-09-15</span> <a href="https://www.neimagazine.com/news/us-backs-thailands-first-smr-study/" target="_blank" rel="noopener">USTDA and EGAT Sign Grant Agreement for Thailand&#x27;s First SMR Feasibility Study</a></li>
+<li><span class="sdate">2026-09-11</span> <a href="https://solarquarter.com/2026/09/11/thailand-to-launch-subsidised-rooftop-solar-programme-for-1-million-households/" target="_blank" rel="noopener">Thailand to Launch Subsidised Rooftop Solar Programme for 1 Million Households</a></li>
+</ul>
+</details>
+</div>
+<div class="empty-card">
+<h4>Financing</h4>
+<details class="pastentries">
+<summary>Past entries<span class="kind">(3)</span></summary>
+<ul>
+<li><span class="sdate">2026-11-23</span> <a href="https://solarquarter.com/2026/11/23/vena-energy-advances-thailands-clean-energy-transition-with-82-mwp-solar-projects/" target="_blank" rel="noopener">Vena Energy Reaches Financial Close on VES 1 (52 MWp) and VES 2 (30 MWp) With EGAT PPAs</a></li>
+<li><span class="sdate">2026-09-16</span> <a href="https://ciosea.economictimes.indiatimes.com/news/consumer-tech/responsability-deepens-thailand-clean-energy-push-with-verdant-energy-funding/134340827" target="_blank" rel="noopener">responsAbility Commits USD 25M Non-Recourse Financing to Verdant Energy for Thailand C&amp;I Solar</a></li>
+<li><span class="sdate">2026-02-10</span> <a href="https://www.saurenergy.asia/thailand-gulf-secures-thb-60-billion-financing-for-clean-energy-pipeline/" target="_blank" rel="noopener">GULF Secures THB 60B Financing for 939 MW Clean Energy Pipeline</a></li>
+</ul>
+</details>
+</div>
+<div class="empty-card">
+<h4>Markets</h4>
+<details class="pastentries">
+<summary>Past entries<span class="kind">(3)</span></summary>
+<ul>
+<li><span class="sdate">2026-09-27</span> <a href="https://www.bangkokpost.com/thailand/general/3326790/govt-defends-solar-sector-as-china-supplies-993-of-imports" target="_blank" rel="noopener">Thailand Solar Panel Imports Jump 88.7% to USD 426.7M in Jan-Jul 2026; China Supplies 99.3%</a></li>
+<li><span class="sdate">2026-06-23</span> <a href="https://technode.global/2026/06/23/thailand-data-center-capacity-set-to-quadruple-as-hyperscalers-drive-growth-bmi/" target="_blank" rel="noopener">Thailand Data Centre Capacity Set to Quadruple: 944 MW Pipeline vs 216 MW Live (BMI)</a></li>
+<li><span class="sdate">2025-01-11</span> <a href="https://erp.today/aws-launches-infrastructure-region-in-apac-plans-us5-billion-thailand-investment/" target="_blank" rel="noopener">AWS Launches Infrastructure Region in Thailand</a></li>
+</ul>
+</details>
+</div>
+</div>
+</div>
+</div>
+<div class="country-section" id="vietnam">
+<div class="country-head"><h2>Vietnam</h2><span class="count-pill">3 entries</span></div>
+<div class="subsection">
+<h4>Competitor activity</h4>
+<div class="entry">
+<div class="date">Dec 5</div>
+<div>
+<h3>Trungnam and VinEnergo Affiliates Both Register for 350 MW Hoa Son Suoi Ong 4 Solar in Khanh Hoa and Bid on Three 100 MW Wind Projects in Gia Lai</h3>
+<p>Trungnam Group&#x27;s Trung Nam Ninh Son 4 Solar Power and Vingroup&#x27;s VinEnergo were the two investors to submit dossiers for the 350 MW Hoa Son Suoi Ong 4 solar project in Khanh Hoa (VND 5.592T, about US$214M; 720.5 million kWh a year). Storage of at least 10% of capacity for two hours is required. In Gia Lai, VinEnergo and Trungnam-linked companies bid for three 100 MW wind projects (Xa Trang, Xa Trang phase 2 and Bo Ngoong) worth over VND 10.5T combined. VinEnergo accounts for about 38% of new wind and solar capacity approved locally since 2025 (2,921 of 7,615 MW, per SHS).</p>
+<a href="https://theinvestor.vn/trungnam-vinenergo-target-multiple-energy-projects-in-south-central-vietnam-d20584.html" target="_blank" rel="noopener">theinvestor.vn ↗</a>
+<details class="similar">
+<summary>More like this<span class="kind">(3)</span></summary>
+<ul>
+<li><span class="sdate">2026-09-24</span> <a href="https://theinvestor.vn/why-two-wind-power-projects-by-nexif-ratch-energy-vinenergo-may-miss-2026-start-d20080.html" target="_blank" rel="noopener">Nexif Ratch&#x27;s 143 MW Van Canh Wind Slips to Q1 2027; VinEnergo&#x27;s 750 MW Hon Trau Phase 1 Faces Marine Overlap Dispute</a></li>
+<li><span class="sdate">2026-07-10</span> <a href="https://theinvestor.vn/vinenergo-ramps-up-renewable-energy-push-with-4-new-subsidiaries-d19322.html" target="_blank" rel="noopener">VinEnergo Ramps Up Renewable Push with Four New Subsidiaries</a></li>
+<li><span class="sdate">2026-05-27</span> <a href="https://theinvestor.vn/trung-nam-renewable-energy-raises-73-mln-in-private-bond-issuance-d19174.html" target="_blank" rel="noopener">Trung Nam Renewable Energy Raises $73.28M via Private Bond Issuance</a></li>
+</ul>
+</details>
+</div>
+</div>
+<div class="entry">
+<div class="date">Dec 4</div>
+<div>
+<h3>J-Power to Acquire 49% of Vietnam Rooftop Solar Company TTC Energy From TTC Group, Closing Expected June 2027</h3>
+<p>J-Power signed a share transfer agreement on 4 December to acquire 49% of TTC Energy, a rooftop solar company operating mainly around Ho Chi Minh City that installs systems on factory and commercial roofs and sells power to the host businesses. TTC Energy has 70 MWp in total, 63 MWp operating, across 128 contracts; TTC Group keeps 51%. Completion is expected in June 2027 and the price is undisclosed. J-Power sees possible future battery distribution and DPPA work, with no timeline.</p>
+<a href="https://www.sbbit.jp/article/cont1/189029" target="_blank" rel="noopener">sbbit.jp ↗</a>
+<details class="similar">
+<summary>More like this<span class="kind">(3)</span></summary>
+<ul>
+<li><span class="sdate">2026-08-25</span> <a href="https://www.outlookbusiness.com/corporate/skye-renewables-acquires-fourth-partner-energys-vietnam-biz" target="_blank" rel="noopener">Skye Renewables Acquires Fourth Partner Energy&#x27;s Vietnam C&amp;I Solar Business</a></li>
+<li><span class="sdate">2026-07-22</span> <a href="https://theinvestor.vn/japans-sharp-energy-solutions-takes-full-control-of-vietnam-solar-unit-d19645.html" target="_blank" rel="noopener">Sharp Energy Solutions Takes Full Control of Vietnam Solar Unit</a></li>
+<li><span class="sdate">2026-03-11</span> <a href="https://www.dealstreetasia.com/stories/susi-fund-asia-clean-capital-vietnam-475499" target="_blank" rel="noopener">SUSI Asia Energy Transition Fund Takes Full Ownership of Asia Clean Capital Vietnam</a></li>
+</ul>
+</details>
+</div>
+</div>
+</div>
+<div class="subsection">
+<h4>Markets</h4>
+<div class="entry">
+<div class="date">Dec 6</div>
+<div>
+<h3>Vietnam Power Authority Forecasts Supply Shortfalls in the North in 2027-2028 and the South in 2029-2030, Calls for Faster Rooftop Solar, Battery and Decentralised Generation</h3>
+<p>Electricity Authority of Vietnam director Nguyen Duc Cuong, speaking at a 30 November meeting, forecast power shortfalls in 2027-2028 in the north and 2029-2030 in the south. He urged faster rooftop solar, BESS and decentralised generation, and said offshore wind needs substantial preparation and pilots first. The findings feed proposed revisions to the national power development plan.</p>
+<a href="https://www.thecooldown.com/green-tech/vietnam-power-shortfalls-rooftop-solar-batteries/" target="_blank" rel="noopener">thecooldown.com ↗</a>
+<details class="similar">
+<summary>More like this<span class="kind">(3)</span></summary>
+<ul>
+<li><span class="sdate">2026-08-20</span> <a href="https://www.wfw.com/articles/vietnam-revises-the-dppa-and-rooftop-solar-framework/" target="_blank" rel="noopener">Vietnam Revises DPPA and Rooftop Solar Framework Under Decree 243/2026</a></li>
+<li><span class="sdate">2026-05-29</span> <a href="https://www.pv-magazine.com/2026/05/29/vietnam-solar-boom-strains-grid-and-tests-project-finance/" target="_blank" rel="noopener">Vietnam Solar Boom Strains Grid and Tests Project Finance; $3.6B a Year Transmission Target</a></li>
+<li><span class="sdate">2025-04-21</span> <a href="https://solarquarter.com/2025/04/21/vietnam-approves-amended-pdp8-a-strategic-shift-towards-a-greener-energy-future/" target="_blank" rel="noopener">Vietnam Approves Amended PDP8</a></li>
+</ul>
+</details>
+</div>
+</div>
+</div>
+<div class="empty-strip">
+<div class="strip-label">No entries this period</div>
+<div class="empty-grid">
+<div class="empty-card">
+<h4>Policy changes</h4>
+<details class="pastentries">
+<summary>Past entries<span class="kind">(3)</span></summary>
+<ul>
+<li><span class="sdate">2026-11-13</span> <a href="https://news.metal.com/newscontent/FLA4HVVA7BDTB5J7FC24IHJHAEL7VB76FIE6BZQ-smm-ess-flash-vietnam-issues-first-price-framework-for-standalone-bess-ceiling-vnd320998kwh" target="_blank" rel="noopener">Vietnam MOIT Issues First Price Framework for Standalone BESS (Decision 2987/QD-BCT)</a></li>
+<li><span class="sdate">2026-11-09</span> <a href="https://www.vietnam.vn/en/bo-cong-thuong-chot-khung-gia-dien-mat-troi-nam-2026-cao-nhat-2-120-dong-kwh" target="_blank" rel="noopener">Vietnam MOIT Issues 2026 Solar Generation Price Framework (Decision 2946/QD-BCT)</a></li>
+<li><span class="sdate">2026-10-15</span> <a href="https://lnkd.in/p/gZjMKR4m" target="_blank" rel="noopener">Vietnam EPTC Releases 2026 Framework Tariff Calculation for Solar and Solar+BESS</a></li>
+</ul>
+</details>
+</div>
+<div class="empty-card">
+<h4>PPAs &amp; MoUs</h4>
+<details class="pastentries">
+<summary>Past entries<span class="kind">(3)</span></summary>
+<ul>
+<li><span class="sdate">2026-11-20</span> <a href="https://vir.com.vn/battery-storage-supports-direct-power-supply-to-vietnam-factory-165622.html" target="_blank" rel="noopener">LEGO Vietnam Factory Starts Battery Storage Supporting VSIP DPPA</a></li>
+<li><span class="sdate">2026-06-03</span> <a href="https://www.ajupress.com/view/20260603122470289" target="_blank" rel="noopener">Samsung Begins Direct Purchase of Renewable Energy at Vietnam Factory Under DPPA</a></li>
+<li><span class="sdate">2026-01-29</span> <a href="https://ts2.tech/en/sembcorp-share-price-jumps-as-micron-power-deal-expands-and-vietnam-park-gets-green-light/" target="_blank" rel="noopener">Sembcorp Expands Micron Power Deal by 150 MW</a></li>
+</ul>
+</details>
+</div>
+<div class="empty-card">
+<h4>Financing</h4>
+<details class="pastentries">
+<summary>Past entries<span class="kind">(3)</span></summary>
+<ul>
+<li><span class="sdate">2026-11-12</span> <a href="https://solarquarter.com/2026/11/12/coro-energy-secures-us20-million-mirova-financing-to-expand-vietnams-rooftop-solar-portfolio/" target="_blank" rel="noopener">Coro Energy Secures Up to US$20M Mirova Senior Debt Facility for Vietnam C&amp;I Rooftop Solar</a></li>
+<li><span class="sdate">2026-10-08</span> <a href="https://powerline.net.in/news/vietnams-evnnpt-secures-usd27-million-loan-for-220-kv-transmission-line-12636503" target="_blank" rel="noopener">EVNNPT Secures USD 27M Loan from VPBank for 220 kV Transmission Line</a></li>
+<li><span class="sdate">2026-10-07</span> <a href="https://dtinews.dantri.com.vn/vietnam-today/jica-plans-usd-630m-a-year-in-loans-to-support-vietnams-growth-20261007165853162.htm" target="_blank" rel="noopener">JICA Plans JPY 100 Billion a Year in Loans to Vietnam</a></li>
+</ul>
+</details>
+</div>
+</div>
+</div>
+</div>
+<div class="country-section" id="south-korea">
+<div class="country-head"><h2>South Korea</h2><span class="count-pill">2 entries</span></div>
+<div class="subsection">
+<h4>Competitor activity</h4>
+<div class="entry">
+<div class="date">Dec 3</div>
+<div>
+<h3>Hanwha Systems Wins KRW 150B Contract for 400 MW Haenam Solar Plant, Korea&#x27;s Largest Single-Site Solar, With Digital Twin and 154 kV Substation Equipment</h3>
+<p>Hanwha Systems&#x27; ICT division signed a KRW 150B (about US$113M) contract with Haenam Hope Energy for the 400 MW Haenam solar plant in South Jeolla, Korea&#x27;s largest single-site solar plant. Scope covers a digital twin, solar modules, 154 kV substation equipment and switchboards. Total construction cost is about KRW 481.7B, completion is end-December 2028 and output about 530 GWh a year; KOEN leads the project. On 25 November Hanwha Systems also signed an MOU with KOEN, KIER and WeMB on an AI-based solar O&amp;M platform.</p>
+<a href="https://biz.heraldcorp.com/article/10957676" target="_blank" rel="noopener">biz.heraldcorp.com ↗</a>
+<details class="similar">
+<summary>More like this<span class="kind">(3)</span></summary>
+<ul>
+<li><span class="sdate">2026-08-07</span> <a href="https://evrimagaci.org/gpt/south-korea-breaks-ground-on-largest-solar-project-543667" target="_blank" rel="noopener">South Korea Breaks Ground on 400 MW Haenam Solar Complex: KOEN EPC, SK Hynix Offtake, COD 2028</a></li>
+<li><span class="sdate">2026-05-21</span> <a href="https://www.thelec.net/news/articleView.html?idxno=10667" target="_blank" rel="noopener">Hanwha Qcells Contracted to Supply Domestically Produced Modules for 400 MW Haenam Solar</a></li>
+<li><span class="sdate">2026-11-20</span> <a href="https://finance.biggo.com/news/ee1e8eef-f9c8-4bb5-889e-f26a099cf703" target="_blank" rel="noopener">Korea Fair Trade Commission Raids Hanwha Solutions, HD Hyundai Energy Solutions and Hansol Technics Over Suspected Price Collusion</a></li>
+</ul>
+</details>
+</div>
+</div>
+</div>
+<div class="subsection">
+<h4>Markets</h4>
+<div class="entry">
+<div class="date">Nov 27</div>
+<div>
+<h3>Samsung SDI Wins 751 MW (63%) and SK On 443 MW (37%) of Korea&#x27;s Record 1,194 MW Third ESS Central Contract Market; LG Energy Solution Did Not Bid</h3>
+<p>In the third ESS central contract market, 1,194 MW went to priority negotiation against a 1,180 MW tender (awards allowed up to 105%). Samsung SDI won 751 MW (63%), a cumulative 1,380 MW, and SK On 443 MW (37%), a cumulative 727 MW; LG Energy Solution did not bid. Final volumes were confirmed on 4 December. Developers need a generation licence by August 2027 and must finish construction by February 2029. The tender covers 14 sites and about KRW 2 trillion; the fourth is planned for H1 2027.</p>
+<a href="https://biz.heraldcorp.com/article/10951388" target="_blank" rel="noopener">biz.heraldcorp.com ↗</a>
+<details class="similar">
+<summary>More like this<span class="kind">(3)</span></summary>
+<ul>
+<li><span class="sdate">2026-09-25</span> <a href="https://www.mvapulse.com/south-korea-invites-bids-for-6-6-gwh-energy-storage-capacity/" target="_blank" rel="noopener">Korea Power Exchange Launches 1.18 GW / 6.6 GWh ESS Tender Under 2026 Central Contract Market</a></li>
+<li><span class="sdate">2025-12-15</span> <a href="https://www.energy-storage.news/korea-power-exchange-to-announce-winners-of-540mw-3240mwh-energy-storage-auction-in-february/" target="_blank" rel="noopener">KPX to Announce Winners of 540 MW / 3,240 MWh ESS Auction</a></li>
+<li><span class="sdate">2025-08-01</span> <a href="https://zdnet.co.kr/view/?no=20250731191401" target="_blank" rel="noopener">Samsung SDI Wins 563 MW in First ESS Central Contract Tender</a></li>
+</ul>
+</details>
+</div>
+</div>
+</div>
+<div class="empty-strip">
+<div class="strip-label">No entries this period</div>
+<div class="empty-grid">
+<div class="empty-card">
+<h4>Policy changes</h4>
+<details class="pastentries">
+<summary>Past entries<span class="kind">(3)</span></summary>
+<ul>
+<li><span class="sdate">2026-10-25</span> <a href="https://news.sbs.co.kr/english/article.do?news_id=N1008813653" target="_blank" rel="noopener">South Korea Plans RE Target System for Public Institutions, Starting Alongside RPS Abolition</a></li>
+<li><span class="sdate">2026-10-20</span> <a href="https://solarbytes.info/battery-and-energy-storage-system/south-korea-mcee-outdoor-bess-guideline-permit-time-3-months-12692057" target="_blank" rel="noopener">South Korea MCEE Guideline Classes Sealed Outdoor BESS as a Structure, Cutting Permitting by Up to 3 Months</a></li>
+<li><span class="sdate">2026-10-12</span> <a href="https://www.pv-magazine.com/2026/10/12/south-korea-details-auction-market-to-replace-renewable-quota-system/" target="_blank" rel="noopener">South Korea Publishes Draft Rules for New RE Auction Contract Market; First Tender Q1 2027</a></li>
+</ul>
+</details>
+</div>
+<div class="empty-card">
+<h4>PPAs &amp; MoUs</h4>
+<details class="pastentries">
+<summary>Past entries<span class="kind">(3)</span></summary>
+<ul>
+<li><span class="sdate">2026-11-21</span> <a href="https://solarquarter.com/2026/11/21/b-grimm-power-starts-364-8-mw-offshore-wind-operations-in-south-korea-advances-340-mw-project/" target="_blank" rel="noopener">B.Grimm Power Korea: 364.8 MW Nakwol Offshore Wind Starts Commercial Sales; 340 MW Hanbit Secures 20-Year REC Agreements</a></li>
+<li><span class="sdate">2026-09-29</span> <a href="https://www.thelec.net/news/articleView.html?idxno=14273" target="_blank" rel="noopener">Korea Zinc Signs 20-Year Fixed-Price Solar PPA with Hanwha Shinhan Terawatt Hour</a></li>
+<li><span class="sdate">2026-09-16</span> <a href="https://solarquarter.com/2026/09/16/gurin-energy-naver-sign-mou-for-216-mw-jindo-green-solar-project-in-south-korea/" target="_blank" rel="noopener">Gurīn Energy and NAVER Sign MoU for 216 MW Jindo Green Solar</a></li>
+</ul>
+</details>
+</div>
+<div class="empty-card">
+<h4>Financing</h4>
+<details class="pastentries">
+<summary>Past entries<span class="kind">(3)</span></summary>
+<ul>
+<li><span class="sdate">2026-06-25</span> <a href="https://www.businesskorea.co.kr/news/articleView.html?idxno=270659" target="_blank" rel="noopener">Brookfield Expands South Korea Investment Commitment to KRW 30 Trillion</a></li>
+<li><span class="sdate">2026-04-09</span> <a href="https://biz.chosun.com/en/en-finance/2026/04/09/U6PLFRA3KJEILBIQXPBTXBUBV4/" target="_blank" rel="noopener">Shinan-Ui 390 MW Offshore Wind Closes KRW 2.5 Trillion Senior Loan Financing</a></li>
+<li><span class="sdate">2025-10-24</span> <a href="https://www.mk.co.kr/en/economy/11449928" target="_blank" rel="noopener">BlackRock&#x27;s Vena Group Commits KRW 20 Trillion to South Korean Renewables</a></li>
+</ul>
+</details>
+</div>
+</div>
+</div>
+</div>
+<div class="country-section" id="singapore">
+<div class="country-head"><h2>Singapore</h2><span class="count-pill">Quiet this period</span></div>
+<p class="lead" style="margin:6px 0 14px;">No new entries this period. The most recent Singapore entry is SunCable's 12 November update on its Australia to Singapore cable route (under Competitor activity, Past entries).</p>
+<div class="empty-strip">
+<div class="strip-label">No entries this period</div>
+<div class="empty-grid">
+<div class="empty-card">
+<h4>Policy changes</h4>
+<details class="pastentries">
+<summary>Past entries<span class="kind">(3)</span></summary>
+<ul>
+<li><span class="sdate">2026-10-27</span> <a href="https://www.ema.gov.sg/news-events/news/media-releases/2026/ema-launches-new-initiatives-to-boost-solar-deployment-in-singapore1" target="_blank" rel="noopener">Singapore Updates SS 673 Code of Practice for RECs</a></li>
+<li><span class="sdate">2026-09-18</span> <a href="https://www.edb.gov.sg/en/news-and-insights/singapore-drafts-framework-for-cross-border-trade-of-renewable-energy-certificates-within-asean" target="_blank" rel="noopener">Singapore EMA Drafts Framework for Cross-Border ASEAN Trade of RECs</a></li>
+<li><span class="sdate">2025-08-19</span> <a href="https://www.edb.gov.sg/en/news-and-insights/singapore-inks-carbon-credit-transfer-agreement-with-thailand-first-one-with-a-southeast-asian-country" target="_blank" rel="noopener">Singapore Signs First Carbon Credit Implementation Agreement with Thailand</a></li>
+</ul>
+</details>
+</div>
+<div class="empty-card">
+<h4>Competitor activity</h4>
+<details class="pastentries">
+<summary>Past entries<span class="kind">(3)</span></summary>
+<ul>
+<li><span class="sdate">2026-11-12</span> <a href="https://www.zaobao.com.sg/en/news/singapore/suncable-largely-finalises-subsea-cable-route-targets-electricity-supply-australia-singapore-around" target="_blank" rel="noopener">SunCable Largely Finalises Subsea Cable Route From Australia; Supply to Singapore Around 2035</a></li>
+<li><span class="sdate">2026-08-24</span> <a href="https://scanx.trade/stock-market-news/companies/digital-realty-secures-50-mw-data-center-allocation-singapore/49167449" target="_blank" rel="noopener">Digital Realty Wins Singapore DC-CFA2 Provisional 50 MW Allocation at Jurong Island</a></li>
+<li><span class="sdate">2026-03-02</span> <a href="https://www.datacenterdynamics.com/en/news/bridge-dc-inks-mou-with-concord-energy-for-data-center-renewable-and-hydrogen-use/" target="_blank" rel="noopener">Bridge Data Centres and Concord New Energy Sign MOU on Barge-Based Hydrogen Power</a></li>
+</ul>
+</details>
+</div>
+<div class="empty-card">
+<h4>PPAs &amp; MoUs</h4>
+<details class="pastentries">
+<summary>Past entries<span class="kind">(3)</span></summary>
+<ul>
+<li><span class="sdate">2026-10-13</span> <a href="https://www.akamai.com/newsroom/press-release/akamai-and-edp-sign-power-purchase-agreement-as-digital-infrastructure-demand-grows" target="_blank" rel="noopener">Akamai Signs VPPA with EDP APAC for Output of 27 Singapore Rooftop Solar Sites</a></li>
+<li><span class="sdate">2026-08-18</span> <a href="https://solarquarter.com/2026/08/18/equinix-signs-50-mwp-solar-ppa-with-flo-energy-to-boost-renewable-power-in-singapore/" target="_blank" rel="noopener">Equinix Signs Up-to-50 MWp Rooftop Solar PPA with Flo Energy Singapore</a></li>
+<li><span class="sdate">2025-12-05</span> <a href="https://solarquarter.com/2025/12/05/tepco-signs-20-year-virtual-ppa-to-supply-clean-energy-to-equinix-data-centers-in-singapore/" target="_blank" rel="noopener">TEPCO Signs 20-Year Virtual PPA to Supply Clean Energy to Equinix Data Centres</a></li>
+</ul>
+</details>
+</div>
+<div class="empty-card">
+<h4>Financing</h4>
+<details class="pastentries">
+<summary>Past entries<span class="kind">(1)</span></summary>
+<ul>
+<li><span class="sdate">2025-02-07</span> <a href="https://nextbillion.net/news/responsability-to-invest-up-to-usd-15-million-in-august-energy/" target="_blank" rel="noopener">responsAbility to Invest up to USD 15M in August Energy</a></li>
+</ul>
+</details>
+</div>
+<div class="empty-card">
+<h4>Markets</h4>
+<details class="pastentries">
+<summary>Past entries<span class="kind">(3)</span></summary>
+<ul>
+<li><span class="sdate">2026-09-28</span> <a href="https://megaproject.com/news/powerplant/plm-starts-938-m-singapore-power-plant" target="_blank" rel="noopener">PLM Power Breaks Ground on Singapore&#x27;s First Gas+BESS Integrated Plant</a></li>
+<li><span class="sdate">2025-01-08</span> <a href="https://themalaysianreserve.com/2025/01/08/micron-to-spend-us7b-building-singapore-memory-chip-plant/" target="_blank" rel="noopener">Micron to Build $7B Memory Chip Plant</a></li>
+<li><span class="sdate">2024-12-06</span> <a href="https://www.scmp.com/week-asia/economics/article/3290758/singapore-looks-its-neighbours-import-low-carbon-energy-obstacles-remain" target="_blank" rel="noopener">Singapore Imports Low-Carbon Energy from Malaysia</a></li>
+</ul>
+</details>
+</div>
+</div>
+</div>
+</div>
+
+<div class="sp-library">
+<h2>S&amp;P Global: Published this period</h2>
+<p class="sp-lib-note">S&amp;P reports added 25 Nov – 7 Dec 2026</p>
+<div class="sp-lib-row">
+<div class="sp-lib-title">Global Corporate Clean Energy Procurement Market Briefing Summary: Q3 2026 <span style="font-size:0.75em;color:var(--muted);font-weight:400;">· November 2026</span></div>
+<div class="sp-lib-links">
+<a href="https://ibvogt-my.sharepoint.com/personal/tristan_pheh_ibvogt_com/Documents/Documents/ibv/MarketResources/S&amp;P/202611/Global_Corporate_Clean_Energy_Procurement_Market_Briefing_Summary___Q3_2026.pdf" target="_blank" rel="noopener">PDF</a>
+</div>
+</div>
+<div class="sp-lib-row">
+<div class="sp-lib-title">Asia-Pacific Gas-Fired Power Generation Weekly Report: Japan and South Korea lift gas burn; Vietnam falls <span style="font-size:0.75em;color:var(--muted);font-weight:400;">· Dec 3, 2026</span></div>
+<div class="sp-lib-links">
+<a href="https://ibvogt-my.sharepoint.com/personal/tristan_pheh_ibvogt_com/Documents/Documents/ibv/MarketResources/S&amp;P/202612/Asia-Pacific_Gas-Fired_Power_Generation_Weekly_Report__Japan_and_South_Korea_lift_gas_burn__Vietnam_falls.pdf" target="_blank" rel="noopener">PDF</a>
+</div>
+</div>
+</div>
+
+<footer>
+Built from the seven country-specific "Radar (auto-refreshed)" files in SharePoint MarketResources, filtered to 25 Nov – 7 Dec 2026. S&amp;P Global content is summarised in our own words; full reports are on the S&amp;P platform. Palette approximates ib vogt branding.<br><br>
+<a href="https://ibvogt-my.sharepoint.com/personal/tristan_pheh_ibvogt_com/Documents/Documents/ibv/MarketResources/Radar.xlsx" target="_blank" rel="noopener" style="color:var(--moss-dark);border-bottom:1px solid var(--moss);text-decoration:none;">Open the master Radar.xlsx in SharePoint ↗</a>
+</footer>
+
+</div>
+</body>
+</html>
